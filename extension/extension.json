@@ -1,0 +1,26 @@
+{
+  "name": "pcb-art-workshop",
+  "uuid": "b362d84a941b415e88c876f1247a564c",
+  "displayName": "PCB 图像工坊",
+  "description": "打开本机 PCB 图片分区、V2 色卡匹配与点阵图层工具。",
+  "version": "0.1.0",
+  "publisher": "PCB Art Workshop",
+  "categories": "PCB",
+  "entry": "./dist/index",
+  "dependentExtensions": {},
+  "headerMenus": {
+    "pcb": [
+      {
+        "id": "pcbArtWorkshop",
+        "title": "PCB 图像工坊",
+        "menuItems": [
+          {
+            "id": "pcbArtWorkshopOpen",
+            "title": "打开图像分区与色卡匹配",
+            "registerFn": "openWorkshop"
+          }
+        ]
+      }
+    ]
+  }
+}

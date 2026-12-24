@@ -1,0 +1,2007 @@
+{
+  "name": "蓝色",
+  "key": "blue",
+  "sha256": "938e515cb60f1864f0961b08b61cb9214da8d0a1c7480a13177246c7409e4778",
+  "records": [
+    {
+      "sample_id": "AB-10",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        46.391,
+        110.6258
+      ],
+      "hex": "#002E6F",
+      "lab": [
+        20.5323,
+        14.0997,
+        -41.0557
+      ]
+    },
+    {
+      "sample_id": "AB-20",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        52.164,
+        119.9178
+      ],
+      "hex": "#003478",
+      "lab": [
+        23.0811,
+        14.0123,
+        -42.8585
+      ]
+    },
+    {
+      "sample_id": "AB-30",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        57.4916,
+        128.2601
+      ],
+      "hex": "#003980",
+      "lab": [
+        25.381,
+        13.8433,
+        -44.3889
+      ]
+    },
+    {
+      "sample_id": "AB-40",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        62.216,
+        135.6576
+      ],
+      "hex": "#003E88",
+      "lab": [
+        27.3963,
+        13.7046,
+        -45.7342
+      ]
+    },
+    {
+      "sample_id": "AB-50",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        68.0171,
+        144.6802
+      ],
+      "hex": "#004491",
+      "lab": [
+        29.8369,
+        13.521,
+        -47.3423
+      ]
+    },
+    {
+      "sample_id": "AB-60",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        71.9716,
+        150.7504
+      ],
+      "hex": "#004897",
+      "lab": [
+        31.4774,
+        13.3693,
+        -48.3914
+      ]
+    },
+    {
+      "sample_id": "AB-70",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        76.8327,
+        158.1331
+      ],
+      "hex": "#004D9E",
+      "lab": [
+        33.4703,
+        13.158,
+        -49.6348
+      ]
+    },
+    {
+      "sample_id": "AB-80",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        82.2123,
+        166.0102
+      ],
+      "hex": "#0052A6",
+      "lab": [
+        35.6331,
+        12.8123,
+        -50.8606
+      ]
+    },
+    {
+      "sample_id": "AB-90",
+      "material_a": "A",
+      "material_b": "B",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        0.0,
+        87.5522,
+        173.6822
+      ],
+      "hex": "#0058AE",
+      "lab": [
+        37.7494,
+        12.4204,
+        -51.9998
+      ]
+    },
+    {
+      "sample_id": "REF-A",
+      "material_a": "A",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        0.0,
+        41.0,
+        102.1572
+      ],
+      "hex": "#002966",
+      "lab": [
+        18.1337,
+        14.2914,
+        -39.4588
+      ]
+    },
+    {
+      "sample_id": "AC-10",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        17.9952,
+        54.7576,
+        102.8635
+      ],
+      "hex": "#123767",
+      "lab": [
+        23.0468,
+        6.2551,
+        -31.9529
+      ]
+    },
+    {
+      "sample_id": "AC-20",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        35.8525,
+        68.4069,
+        102.7383
+      ],
+      "hex": "#244467",
+      "lab": [
+        28.1932,
+        -0.0882,
+        -23.6599
+      ]
+    },
+    {
+      "sample_id": "AC-30",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        53.2104,
+        81.6514,
+        103.0948
+      ],
+      "hex": "#355267",
+      "lab": [
+        33.4044,
+        -4.1436,
+        -15.7188
+      ]
+    },
+    {
+      "sample_id": "AC-40",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        71.4918,
+        95.6217,
+        103.5025
+      ],
+      "hex": "#476068",
+      "lab": [
+        38.9745,
+        -6.9224,
+        -7.4169
+      ]
+    },
+    {
+      "sample_id": "AC-50",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        87.321,
+        107.8077,
+        103.4442
+      ],
+      "hex": "#576C67",
+      "lab": [
+        43.8202,
+        -8.6069,
+        -0.0941
+      ]
+    },
+    {
+      "sample_id": "AC-60",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        101.7652,
+        118.7697,
+        103.3414
+      ],
+      "hex": "#667767",
+      "lab": [
+        48.1791,
+        -9.5478,
+        6.3934
+      ]
+    },
+    {
+      "sample_id": "AC-70",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        120.7035,
+        133.1521,
+        103.1871
+      ],
+      "hex": "#798567",
+      "lab": [
+        53.8603,
+        -10.2672,
+        14.6695
+      ]
+    },
+    {
+      "sample_id": "AC-80",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        138.2452,
+        146.5169,
+        102.437
+      ],
+      "hex": "#8A9366",
+      "lab": [
+        59.0759,
+        -10.674,
+        22.412
+      ]
+    },
+    {
+      "sample_id": "AC-90",
+      "material_a": "A",
+      "material_b": "C",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        154.7413,
+        159.0942,
+        102.058
+      ],
+      "hex": "#9B9F66",
+      "lab": [
+        63.9437,
+        -10.7728,
+        29.2789
+      ]
+    },
+    {
+      "sample_id": "REF-B",
+      "material_a": "B",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        0.0,
+        93.0,
+        182.0
+      ],
+      "hex": "#005DB6",
+      "lab": [
+        39.9226,
+        12.2341,
+        -53.3892
+      ]
+    },
+    {
+      "sample_id": "AD-10",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        20.9433,
+        53.6781,
+        98.7493
+      ],
+      "hex": "#153663",
+      "lab": [
+        22.5242,
+        5.6878,
+        -30.112
+      ]
+    },
+    {
+      "sample_id": "AD-20",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        44.1998,
+        67.9843,
+        94.939
+      ],
+      "hex": "#2C445F",
+      "lab": [
+        28.1062,
+        -0.5982,
+        -18.7613
+      ]
+    },
+    {
+      "sample_id": "AD-30",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        66.2114,
+        82.0001,
+        92.4444
+      ],
+      "hex": "#42525C",
+      "lab": [
+        33.9421,
+        -3.4232,
+        -8.1147
+      ]
+    },
+    {
+      "sample_id": "AD-40",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        88.634,
+        96.7805,
+        90.4596
+      ],
+      "hex": "#59615A",
+      "lab": [
+        40.1813,
+        -4.5241,
+        2.5207
+      ]
+    },
+    {
+      "sample_id": "AD-50",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        113.863,
+        112.7386,
+        87.4924
+      ],
+      "hex": "#727157",
+      "lab": [
+        46.9963,
+        -4.137,
+        14.2226
+      ]
+    },
+    {
+      "sample_id": "AD-60",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        128.702,
+        121.9009,
+        85.0215
+      ],
+      "hex": "#817A55",
+      "lab": [
+        50.9148,
+        -3.4576,
+        21.1751
+      ]
+    },
+    {
+      "sample_id": "AD-70",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        148.4029,
+        133.5295,
+        80.1686
+      ],
+      "hex": "#948650",
+      "lab": [
+        55.9237,
+        -2.0898,
+        30.7116
+      ]
+    },
+    {
+      "sample_id": "AD-80",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        166.1511,
+        143.3111,
+        74.2101
+      ],
+      "hex": "#A68F4A",
+      "lab": [
+        60.2129,
+        -0.3442,
+        39.4743
+      ]
+    },
+    {
+      "sample_id": "AD-90",
+      "material_a": "A",
+      "material_b": "D",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        183.5337,
+        152.8435,
+        67.8656
+      ],
+      "hex": "#B89944",
+      "lab": [
+        64.3883,
+        1.5591,
+        47.8227
+      ]
+    },
+    {
+      "sample_id": "REF-C",
+      "material_a": "C",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        173.0,
+        173.0,
+        102.0
+      ],
+      "hex": "#ADAD66",
+      "lab": [
+        69.2778,
+        -10.6476,
+        36.427
+      ]
+    },
+    {
+      "sample_id": "AE-10",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        26.8357,
+        63.5325,
+        119.0099
+      ],
+      "hex": "#1B4077",
+      "lab": [
+        27.232,
+        8.0289,
+        -35.5465
+      ]
+    },
+    {
+      "sample_id": "AE-20",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        53.4478,
+        85.8871,
+        135.6019
+      ],
+      "hex": "#355688",
+      "lab": [
+        36.3136,
+        4.2887,
+        -31.3245
+      ]
+    },
+    {
+      "sample_id": "AE-30",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        80.8124,
+        109.464,
+        152.4604
+      ],
+      "hex": "#516D98",
+      "lab": [
+        45.7146,
+        1.7604,
+        -26.616
+      ]
+    },
+    {
+      "sample_id": "AE-40",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        105.677,
+        130.2464,
+        167.5975
+      ],
+      "hex": "#6A82A8",
+      "lab": [
+        53.9063,
+        0.7072,
+        -22.6668
+      ]
+    },
+    {
+      "sample_id": "AE-50",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        132.0625,
+        152.2843,
+        183.1621
+      ],
+      "hex": "#8498B7",
+      "lab": [
+        62.4097,
+        0.0278,
+        -18.3807
+      ]
+    },
+    {
+      "sample_id": "AE-60",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        149.7748,
+        167.1027,
+        193.5074
+      ],
+      "hex": "#96A7C2",
+      "lab": [
+        68.0278,
+        -0.2458,
+        -15.5328
+      ]
+    },
+    {
+      "sample_id": "AE-70",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        175.6406,
+        188.712,
+        208.4789
+      ],
+      "hex": "#B0BDD0",
+      "lab": [
+        76.0916,
+        -0.4392,
+        -11.4452
+      ]
+    },
+    {
+      "sample_id": "AE-80",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        203.2441,
+        211.7302,
+        224.4726
+      ],
+      "hex": "#CBD4E0",
+      "lab": [
+        84.53,
+        -0.4179,
+        -7.2608
+      ]
+    },
+    {
+      "sample_id": "AE-90",
+      "material_a": "A",
+      "material_b": "E",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        227.8043,
+        232.2004,
+        238.8623
+      ],
+      "hex": "#E4E8EF",
+      "lab": [
+        91.9139,
+        -0.2458,
+        -3.7375
+      ]
+    },
+    {
+      "sample_id": "REF-D",
+      "material_a": "D",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        202.825,
+        163.9867,
+        62.4801
+      ],
+      "hex": "#CBA43E",
+      "lab": [
+        69.1648,
+        3.6251,
+        55.9319
+      ]
+    },
+    {
+      "sample_id": "BC-10",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        17.9978,
+        101.3713,
+        174.6864
+      ],
+      "hex": "#1265AF",
+      "lab": [
+        42.1379,
+        4.6432,
+        -45.5253
+      ]
+    },
+    {
+      "sample_id": "BC-20",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        35.8566,
+        110.3509,
+        167.6413
+      ],
+      "hex": "#246EA8",
+      "lab": [
+        44.8187,
+        -2.1246,
+        -37.1039
+      ]
+    },
+    {
+      "sample_id": "BC-30",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        54.5966,
+        119.7319,
+        160.3039
+      ],
+      "hex": "#3778A0",
+      "lab": [
+        47.901,
+        -7.6136,
+        -27.9264
+      ]
+    },
+    {
+      "sample_id": "BC-40",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        71.9781,
+        128.2593,
+        153.0452
+      ],
+      "hex": "#488099",
+      "lab": [
+        50.9006,
+        -11.2832,
+        -18.9979
+      ]
+    },
+    {
+      "sample_id": "BC-50",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        89.8698,
+        136.3502,
+        144.7643
+      ],
+      "hex": "#5A8891",
+      "lab": [
+        53.9316,
+        -13.5112,
+        -9.5126
+      ]
+    },
+    {
+      "sample_id": "BC-60",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        102.4232,
+        141.9238,
+        138.4526
+      ],
+      "hex": "#668E8A",
+      "lab": [
+        56.1079,
+        -14.3692,
+        -2.5626
+      ]
+    },
+    {
+      "sample_id": "BC-70",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        120.4587,
+        149.9198,
+        129.0953
+      ],
+      "hex": "#789681",
+      "lab": [
+        59.3427,
+        -14.6689,
+        7.6095
+      ]
+    },
+    {
+      "sample_id": "BC-80",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        138.8698,
+        157.8569,
+        119.6462
+      ],
+      "hex": "#8B9E78",
+      "lab": [
+        62.7013,
+        -13.8396,
+        17.7995
+      ]
+    },
+    {
+      "sample_id": "BC-90",
+      "material_a": "B",
+      "material_b": "C",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        154.7417,
+        164.636,
+        111.5359
+      ],
+      "hex": "#9BA570",
+      "lab": [
+        65.6566,
+        -12.4596,
+        26.4268
+      ]
+    },
+    {
+      "sample_id": "REF-E",
+      "material_a": "E",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "sample_id": "BD-10",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        20.8155,
+        100.3735,
+        170.9018
+      ],
+      "hex": "#1564AB",
+      "lab": [
+        41.6554,
+        3.9583,
+        -44.0675
+      ]
+    },
+    {
+      "sample_id": "BD-20",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        45.5749,
+        110.5594,
+        158.9322
+      ],
+      "hex": "#2E6F9F",
+      "lab": [
+        44.7215,
+        -4.1555,
+        -32.1119
+      ]
+    },
+    {
+      "sample_id": "BD-30",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        68.8796,
+        120.9095,
+        149.7873
+      ],
+      "hex": "#457996",
+      "lab": [
+        48.3952,
+        -8.8252,
+        -20.945
+      ]
+    },
+    {
+      "sample_id": "BD-40",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        91.4916,
+        131.4423,
+        142.0218
+      ],
+      "hex": "#5B838E",
+      "lab": [
+        52.4574,
+        -11.0535,
+        -10.1205
+      ]
+    },
+    {
+      "sample_id": "BD-50",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        119.1504,
+        143.2807,
+        130.8273
+      ],
+      "hex": "#778F83",
+      "lab": [
+        57.3621,
+        -11.2008,
+        3.7693
+      ]
+    },
+    {
+      "sample_id": "BD-60",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        135.3364,
+        149.5153,
+        122.4678
+      ],
+      "hex": "#87967A",
+      "lab": [
+        60.1173,
+        -10.2452,
+        12.5968
+      ]
+    },
+    {
+      "sample_id": "BD-70",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        153.493,
+        154.8946,
+        109.4122
+      ],
+      "hex": "#999B6D",
+      "lab": [
+        62.7948,
+        -8.0665,
+        23.7567
+      ]
+    },
+    {
+      "sample_id": "BD-80",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        170.267,
+        158.3242,
+        94.1873
+      ],
+      "hex": "#AA9E5E",
+      "lab": [
+        64.9251,
+        -4.8372,
+        34.9739
+      ]
+    },
+    {
+      "sample_id": "BD-90",
+      "material_a": "B",
+      "material_b": "D",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        186.9888,
+        161.2946,
+        77.9681
+      ],
+      "hex": "#BBA14E",
+      "lab": [
+        67.057,
+        -0.7773,
+        46.1032
+      ]
+    },
+    {
+      "sample_id": "REF-F",
+      "material_a": "F",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "sample_id": "BE-10",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        26.1285,
+        109.6037,
+        190.3467
+      ],
+      "hex": "#1A6EBE",
+      "lab": [
+        45.6599,
+        6.1635,
+        -49.009
+      ]
+    },
+    {
+      "sample_id": "BE-20",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        52.8911,
+        127.2741,
+        198.7931
+      ],
+      "hex": "#357FC7",
+      "lab": [
+        51.9673,
+        1.2674,
+        -43.7751
+      ]
+    },
+    {
+      "sample_id": "BE-30",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        78.4753,
+        143.9238,
+        206.9708
+      ],
+      "hex": "#4E90CF",
+      "lab": [
+        58.0983,
+        -1.6244,
+        -38.677
+      ]
+    },
+    {
+      "sample_id": "BE-40",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        104.5754,
+        160.7695,
+        214.986
+      ],
+      "hex": "#69A1D7",
+      "lab": [
+        64.3951,
+        -3.3209,
+        -33.2365
+      ]
+    },
+    {
+      "sample_id": "BE-50",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        128.7737,
+        176.1981,
+        221.8158
+      ],
+      "hex": "#81B0DE",
+      "lab": [
+        70.2037,
+        -4.0706,
+        -27.9215
+      ]
+    },
+    {
+      "sample_id": "BE-60",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        150.8844,
+        189.9745,
+        227.5639
+      ],
+      "hex": "#97BEE4",
+      "lab": [
+        75.4259,
+        -4.1262,
+        -22.9458
+      ]
+    },
+    {
+      "sample_id": "BE-70",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        177.9387,
+        206.7131,
+        234.4004
+      ],
+      "hex": "#B2CFEA",
+      "lab": [
+        81.7872,
+        -3.596,
+        -16.8235
+      ]
+    },
+    {
+      "sample_id": "BE-80",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        203.7832,
+        222.7131,
+        240.99
+      ],
+      "hex": "#CCDFF1",
+      "lab": [
+        87.8616,
+        -2.6345,
+        -11.0395
+      ]
+    },
+    {
+      "sample_id": "BE-90",
+      "material_a": "B",
+      "material_b": "E",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        228.5227,
+        238.2455,
+        247.5841
+      ],
+      "hex": "#E5EEF8",
+      "lab": [
+        93.7202,
+        -1.4722,
+        -5.6128
+      ]
+    },
+    {
+      "sample_id": "REF-G",
+      "material_a": "G",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "sample_id": "CD-10",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        176.0137,
+        171.9359,
+        97.764
+      ],
+      "hex": "#B0AC62",
+      "lab": [
+        69.177,
+        -9.2995,
+        38.5307
+      ]
+    },
+    {
+      "sample_id": "CD-20",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        179.8235,
+        171.5198,
+        94.0817
+      ],
+      "hex": "#B4AC5E",
+      "lab": [
+        69.3379,
+        -7.8645,
+        40.6711
+      ]
+    },
+    {
+      "sample_id": "CD-30",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        184.5666,
+        172.0167,
+        91.3547
+      ],
+      "hex": "#B9AC5B",
+      "lab": [
+        69.8486,
+        -6.3955,
+        42.7531
+      ]
+    },
+    {
+      "sample_id": "CD-40",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        189.926,
+        173.455,
+        88.8916
+      ],
+      "hex": "#BEAD59",
+      "lab": [
+        70.6778,
+        -5.1151,
+        45.0738
+      ]
+    },
+    {
+      "sample_id": "CD-50",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        195.7259,
+        174.8198,
+        86.0033
+      ],
+      "hex": "#C4AF56",
+      "lab": [
+        71.5296,
+        -3.6215,
+        47.6056
+      ]
+    },
+    {
+      "sample_id": "CD-60",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        198.61,
+        174.7748,
+        83.5035
+      ],
+      "hex": "#C7AF54",
+      "lab": [
+        71.755,
+        -2.5681,
+        49.1281
+      ]
+    },
+    {
+      "sample_id": "CD-70",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        200.4857,
+        172.9664,
+        79.0505
+      ],
+      "hex": "#C8AD4F",
+      "lab": [
+        71.4108,
+        -1.1374,
+        50.8775
+      ]
+    },
+    {
+      "sample_id": "CD-80",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        201.1894,
+        169.8459,
+        73.3635
+      ],
+      "hex": "#C9AA49",
+      "lab": [
+        70.6106,
+        0.4363,
+        52.6247
+      ]
+    },
+    {
+      "sample_id": "CD-90",
+      "material_a": "C",
+      "material_b": "D",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        200.9883,
+        166.1449,
+        67.4628
+      ],
+      "hex": "#C9A643",
+      "lab": [
+        69.5792,
+        1.9568,
+        54.1479
+      ]
+    },
+    {
+      "sample_id": "REF-H",
+      "material_a": "H",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "sample_id": "CE-10",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "10",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        181.6296,
+        181.6296,
+        118.0823
+      ],
+      "hex": "#B6B676",
+      "lab": [
+        72.5715,
+        -9.8108,
+        32.4145
+      ]
+    },
+    {
+      "sample_id": "CE-20",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "20",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        190.1933,
+        190.1933,
+        134.0431
+      ],
+      "hex": "#BEBE86",
+      "lab": [
+        75.8267,
+        -8.883,
+        28.4408
+      ]
+    },
+    {
+      "sample_id": "CE-30",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "30",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        198.9951,
+        198.9951,
+        150.6194
+      ],
+      "hex": "#C7C797",
+      "lab": [
+        79.1613,
+        -7.8218,
+        24.3082
+      ]
+    },
+    {
+      "sample_id": "CE-40",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "40",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        207.2728,
+        207.2728,
+        166.4586
+      ],
+      "hex": "#CFCFA6",
+      "lab": [
+        82.2891,
+        -6.7204,
+        20.3469
+      ]
+    },
+    {
+      "sample_id": "CE-50",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "50",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3394",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        215.7932,
+        215.7932,
+        182.3424
+      ],
+      "hex": "#D8D8B6",
+      "lab": [
+        85.4865,
+        -5.5914,
+        16.5378
+      ]
+    },
+    {
+      "sample_id": "CE-60",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "60",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.3036",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        220.9088,
+        220.9088,
+        191.8321
+      ],
+      "hex": "#DDDDC0",
+      "lab": [
+        87.3982,
+        -4.8987,
+        14.3034
+      ]
+    },
+    {
+      "sample_id": "CE-70",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "70",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2629",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        229.4938,
+        229.4938,
+        207.6479
+      ],
+      "hex": "#E5E5D0",
+      "lab": [
+        90.5919,
+        -3.7231,
+        10.6568
+      ]
+    },
+    {
+      "sample_id": "CE-80",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "80",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.2147",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        238.3647,
+        238.3647,
+        223.9539
+      ],
+      "hex": "#EEEEE0",
+      "lab": [
+        93.8752,
+        -2.4809,
+        6.9701
+      ]
+    },
+    {
+      "sample_id": "CE-90",
+      "material_a": "C",
+      "material_b": "E",
+      "nominal_b_percent": "90",
+      "pitch_mm": "0.48",
+      "minority_square_side_mm": "0.1518",
+      "silk_clearance_mm": "0",
+      "rgb": [
+        246.2561,
+        246.2561,
+        238.6779
+      ],
+      "hex": "#F6F6EF",
+      "lab": [
+        96.7875,
+        -1.3154,
+        3.6379
+      ]
+    },
+    {
+      "sample_id": "REF-I",
+      "material_a": "I",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        173.0,
+        173.0,
+        102.0
+      ],
+      "hex": "#ADAD66",
+      "lab": [
+        69.2778,
+        -10.6476,
+        36.427
+      ]
+    },
+    {
+      "sample_id": "DE-10",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "10",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "0.5692",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        182.2398,
+        151.5301,
+        66.6503
+      ],
+      "hex": "#B69843",
+      "lab": [
+        63.9021,
+        1.6249,
+        47.8195
+      ]
+    },
+    {
+      "sample_id": "DE-20",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "20",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "0.805",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        174.6508,
+        150.0671,
+        79.2648
+      ],
+      "hex": "#AF964F",
+      "lab": [
+        62.9087,
+        0.082,
+        40.307
+      ]
+    },
+    {
+      "sample_id": "DE-30",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "30",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "0.9859",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        170.848,
+        151.8103,
+        93.6184
+      ],
+      "hex": "#AB985E",
+      "lab": [
+        63.209,
+        -1.1254,
+        33.1245
+      ]
+    },
+    {
+      "sample_id": "DE-40",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "40",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "1.1384",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        167.8452,
+        154.1889,
+        108.4092
+      ],
+      "hex": "#A89A6C",
+      "lab": [
+        63.8143,
+        -1.9708,
+        25.8817
+      ]
+    },
+    {
+      "sample_id": "DE-50",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "50",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "1.2728",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        165.6599,
+        157.2307,
+        123.7145
+      ],
+      "hex": "#A69D7C",
+      "lab": [
+        64.7326,
+        -2.4443,
+        18.6759
+      ]
+    },
+    {
+      "sample_id": "DE-60",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "60",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "1.1384",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        157.1224,
+        153.3377,
+        129.734
+      ],
+      "hex": "#9D9982",
+      "lab": [
+        63.0763,
+        -2.7511,
+        12.9179
+      ]
+    },
+    {
+      "sample_id": "DE-70",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "70",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "0.9859",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        171.9193,
+        170.7515,
+        155.8095
+      ],
+      "hex": "#ACAB9C",
+      "lab": [
+        69.603,
+        -2.2734,
+        7.8463
+      ]
+    },
+    {
+      "sample_id": "DE-80",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "80",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "0.805",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        187.3646,
+        188.5487,
+        181.5429
+      ],
+      "hex": "#BBBDB6",
+      "lab": [
+        76.174,
+        -1.6938,
+        3.3923
+      ]
+    },
+    {
+      "sample_id": "DE-90",
+      "material_a": "D",
+      "material_b": "E",
+      "nominal_b_percent": "90",
+      "pitch_mm": "1.8",
+      "minority_square_side_mm": "0.5692",
+      "silk_clearance_mm": "0.18",
+      "rgb": [
+        205.4735,
+        208.6048,
+        209.0001
+      ],
+      "hex": "#CDD1D1",
+      "lab": [
+        83.4724,
+        -0.9944,
+        -0.5697
+      ]
+    },
+    {
+      "sample_id": "REF-J",
+      "material_a": "J",
+      "material_b": "",
+      "nominal_b_percent": "0",
+      "pitch_mm": "",
+      "minority_square_side_mm": "",
+      "silk_clearance_mm": "",
+      "rgb": [
+        173.0,
+        173.0,
+        102.0
+      ],
+      "hex": "#ADAD66",
+      "lab": [
+        69.2778,
+        -10.6476,
+        36.427
+      ]
+    }
+  ]
+}

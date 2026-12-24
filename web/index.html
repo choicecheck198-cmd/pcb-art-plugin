@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB 图像工坊</title>
+<link rel="stylesheet" href="/style.css">
+<main>
+  <header><h1>PCB 图像工坊</h1><p>将图像分区并匹配一张 V2 阻焊色卡。</p></header>
+  <section class="controls" aria-label="图像与板色">
+    <label for="file">导入图片<input id="file" type="file" accept="image/*"></label>
+    <label for="mask">阻焊颜色<select id="mask">
+      <option value="purple">紫色</option><option value="blue">蓝色</option>
+      <option value="green">绿色</option><option value="red">红色</option>
+      <option value="white">白色</option><option value="yellow">黄色</option>
+      <option value="black">黑色</option>
+    </select></label>
+  </section>
+  <p id="status" role="status" aria-live="polite">请选择一张图片。</p>
+  <section id="results" hidden>
+    <div class="panels">
+      <figure><figcaption>原图</figcaption><img id="original" alt="导入的原图"></figure>
+      <figure><figcaption>颜色与明度分区</figcaption><img id="regions" alt="区块的 Lab 均值渲染"></figure>
+      <figure><figcaption>V2 色卡匹配</figcaption><img id="matched" alt="按所选色卡映射后的平色图"></figure>
+    </div>
+    <div class="exports">
+      <a id="matched-download" download="matched.png">下载匹配图</a>
+      <a id="report-download" download="results.json">下载匹配记录</a>
+      <a id="geometry-download" download="geometry.json">下载 EDA 图层数据</a>
+    </div>
+  </section>
+</main>
+<script type="module" src="/app.js"></script>
+</html>
