@@ -47,7 +47,8 @@ def build_geometry(analysis):
     xs = ((np.arange(w)+.5)*width/w).astype(int)
     top, left = (cells-h)//2, (cells-w)//2
     recipes = np.full((cells,cells), indexes['REF-A'], dtype=np.uint8)
-    recipes[top:top+h,left:left+w] = lookup[analysis.labels[np.ix_(ys,xs)]]
+    sampled = analysis.labels[np.ix_(ys,xs)]
+    recipes[top:top+h,left:left+w] = np.where(sampled >= 0, lookup[sampled], indexes['REF-A'])
     grid_recipes = recipes.repeat(CELL_PIXELS, axis=0).repeat(CELL_PIXELS, axis=1)
     centers = (np.arange(nominal)+.5) * GRID_MM
     masks = np.zeros((len(LAYERS), nominal, nominal), dtype=bool)
@@ -83,13 +84,32 @@ def build_geometry(analysis):
     preserve = grid_recipes == recipe_ids.index('REF-H') if 'REF-H' in recipe_ids else False
     silk_removed = int(np.count_nonzero(masks[2] & protected & np.logical_not(preserve)))
     masks[2] &= ~protected | preserve
+    outline = None
+    if analysis.contour is not None:
+        import cv2
+        # Use the same fitted canvas as the recipe grid. EDA's Y axis points up.
+        points = (analysis.contour + .5) * [w / width, h / height] + [left, top]
+        points *= CELL_PIXELS * GRID_MM
+        outline = np.round(points * [1, -1] + [MARGIN_MM, BOARD_MM-MARGIN_MM], 5).tolist()
+        outline.append(outline[0])
+        interior = np.zeros((nominal, nominal), dtype=np.uint8)
+        pixels = np.rint(points / GRID_MM - .5).astype(np.int32)
+        cv2.fillPoly(interior, [pixels], 1)
+        # Prevent copper, mask openings, and silk from crossing the routed edge.
+        safe = cv2.erode(interior, np.ones((21,21), np.uint8), borderType=cv2.BORDER_CONSTANT, borderValue=0)
+        masks &= safe.astype(bool)
     geometry = {name: rectangles(mask) for name, mask in zip(LAYERS, masks) if mask.any()}
     for name, mask in zip(LAYERS, masks):
         assert sum(w*h for _, _, w, h in geometry.get(name, [])) == np.count_nonzero(mask)
-    return dict(
+    result = dict(
         boardMm=BOARD_MM, gridMm=GRID_MM, marginMm=MARGIN_MM,
         mask=analysis.report['palette']['key'], layers=geometry,
         summary=dict(sample_grid=[cells,cells], artwork_grid=[w,h],
                      removed_silk_pixels=silk_removed,
                      rectangles={name:len(rects) for name,rects in geometry.items()}),
     )
+    if outline is not None:
+        result['outlineMm'] = outline
+        result['summary']['outline_vertices'] = len(outline)-1
+        result['summary']['edge_margin_mm'] = .2
+    return result

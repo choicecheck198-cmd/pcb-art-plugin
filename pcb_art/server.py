@@ -4,16 +4,20 @@ import base64
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from io import BytesIO
 import json
+from secrets import token_urlsafe
 from threading import Lock
 from urllib.parse import parse_qs, urlsplit
 
 from PIL import Image
 
-from .eda import write_board
+from .eda import diagnostic, targets, write_board
 from .geometry import build_geometry
 from .pipeline import ROOT, analyze
 
 ANALYSIS_LOCK = Lock()
+PREVIEWS = {}
+PREVIEW_LOCK = Lock()
+LOCAL_URL = 'http://127.0.0.1:8765'
 
 
 def png_data(pixels):
@@ -51,23 +55,25 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         route = urlsplit(self.path)
-        if route.path != '/analyze':
+        if route.path not in ('/analyze', '/targets', '/import', '/preview'):
             self.send_error(404)
             return
         origin = self.headers.get('Origin')
-        if origin and origin != 'http://127.0.0.1:8765':
+        if origin and origin != LOCAL_URL:
             self.send_error(403)
+            return
+        if route.path != '/analyze':
+            if origin != LOCAL_URL or self.headers.get('Host') != '127.0.0.1:8765':
+                self.send_error(403)
+                return
+            self.eda_request(route.path)
             return
         if self.headers.get('Content-Type') != 'application/octet-stream':
             self.send_error(415)
             return
         query = parse_qs(route.query, keep_blank_values=True)
-        write = query.get('write', ['0'])
-        if write not in (['0'], ['1']):
+        if set(query) - {'mask', 'background'} or query.get('background', ['0']) not in (['0'], ['1']):
             self.send_error(400)
-            return
-        if write == ['1'] and (not origin or self.headers.get('Host') != '127.0.0.1:8765'):
-            self.send_error(403)
             return
         try:
             length = int(self.headers.get('Content-Length', '0'))
@@ -76,7 +82,7 @@ class Handler(BaseHTTPRequestHandler):
             mask, = query.get('mask', [])
             payload = self.rfile.read(length)
             with ANALYSIS_LOCK, Image.open(BytesIO(payload)) as image:
-                analysis = analyze(image, mask)
+                analysis = analyze(image, mask, remove_background=query.get('background') == ['1'])
                 geometry = build_geometry(analysis)
         except (ValueError, OSError, Image.DecompressionBombError) as err:
             self.json_reply(400, {'error': str(err) or '无法解析图片或参数。'})
@@ -86,9 +92,73 @@ class Handler(BaseHTTPRequestHandler):
             original=png_data(analysis.original), regions=png_data(analysis.partition),
             matched=png_data(analysis.mapped), report=analysis.report, geometry=geometry,
         )
-        if write == ['1']:
-            result['board'] = write_board(geometry)
+        if analysis.contour is not None:
+            result['outlined'] = png_data(analysis.contour_preview())
+        token = token_urlsafe(24)
+        result['token'] = token
+        with PREVIEW_LOCK:
+            if len(PREVIEWS) >= 4:
+                oldest = next((k for k, v in PREVIEWS.items() if not v.get('busy')), None)
+                if oldest:
+                    del PREVIEWS[oldest]
+            PREVIEWS[token] = result
         self.json_reply(200, result)
+
+    def report_error(self, status, error):
+        reason, steps = diagnostic(error)
+        self.json_reply(status, {'error': reason, 'steps': steps})
+
+    def eda_request(self, path):
+        if self.headers.get('Content-Type') != 'application/json':
+            self.send_error(415)
+            return
+        try:
+            size = int(self.headers.get('Content-Length', 0))
+            if not 0 < size <= 4096:
+                raise ValueError()
+            data = json.loads(self.rfile.read(size))
+            if path == '/targets':
+                self.json_reply(200, {'targets': targets()})
+                return
+            token = data['token']
+            if not isinstance(token, str):
+                raise ValueError()
+            if path == '/import' and not isinstance(data['target'], dict):
+                raise ValueError()
+            with PREVIEW_LOCK:
+                preview = PREVIEWS.get(token)
+                if preview is None:
+                    self.json_reply(409, {'error': '预览已过期或服务已重启。', 'steps': '重新选择图片生成预览。'})
+                    return
+                if path == '/preview':
+                    self.json_reply(200, preview.copy())
+                    return
+                if preview.get('board'):
+                    self.json_reply(409, {'error': '此预览已成功导入。', 'steps': '在 EDA 中查看已保存的图案。'})
+                    return
+                if preview.get('busy'):
+                    self.json_reply(409, {'error': '此预览正在写入。', 'steps': '请等待写入完成，再刷新页面查看状态。'})
+                    return
+                preview['busy'] = True
+            try:
+                board = write_board(preview['geometry'], data['target'], data.get('replaceOutline') is True)
+                with PREVIEW_LOCK:
+                    preview['board'] = board
+                    preview.pop('failure', None)
+            except (RuntimeError, OSError, ValueError, KeyError, TypeError) as error:
+                reason, steps = diagnostic(error)
+                with PREVIEW_LOCK:
+                    preview['failure'] = {'error': reason, 'steps': steps}
+                self.json_reply(409, preview['failure'])
+                return
+            finally:
+                with PREVIEW_LOCK:
+                    preview['busy'] = False
+            self.json_reply(200, board)
+        except (ValueError, KeyError, TypeError):
+            self.json_reply(400, {'error': '请求参数无效。'})
+        except (RuntimeError, OSError) as error:
+            self.report_error(503, error)
 
 
 def main():

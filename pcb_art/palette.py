@@ -10,7 +10,8 @@ def match_palette(region_lab, regions, original_lab, palette):
     closest = np.argmin(distance, axis=1)
     selected = [records[i] for i in closest]
     rgb = np.rint([record['rgb'] for record in selected]).astype(np.uint8)
-    pixel_error = color.deltaE_ciede2000(original_lab, palette_lab[closest][regions])
+    visible = regions >= 0
+    pixel_error = color.deltaE_ciede2000(original_lab[visible], palette_lab[closest][regions[visible]])
     stats = dict(
         name=palette['name'], key=palette['key'],
         source_render_sha256=palette['sha256'],

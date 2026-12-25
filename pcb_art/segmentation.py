@@ -3,18 +3,32 @@
 import heapq
 
 import numpy as np
-from skimage import color, segmentation
+from skimage import color
+
+from .styleanime import PART_NAMES
+
+
+def split_by_part(labels, parts):
+    """Split a superpixel wherever the semantic part changes, preserving masked pixels."""
+    visible = labels >= 0
+    result = np.full_like(labels, -1)
+    keys = labels[visible] * len(PART_NAMES) + parts[visible]
+    unique, inverse = np.unique(keys, return_inverse=True)
+    result[visible] = inverse
+    return result, unique % len(PART_NAMES)
 
 def region_statistics(labels, lab):
-    counts = np.bincount(labels.ravel())
+    visible = labels >= 0
+    ids = labels[visible]
+    counts = np.bincount(ids)
     totals = np.column_stack([
-        np.bincount(labels.ravel(), weights=channel.ravel())
+        np.bincount(ids, weights=channel[visible])
         for channel in np.moveaxis(lab, -1, 0)
     ])
     return counts, totals
 
 
-def merge_regions(labels, lab, threshold):
+def merge_regions(labels, lab, threshold, parts=None):
     counts, totals = region_statistics(labels, lab)
     means = totals / counts[:, None]
     parent = np.arange(len(counts))
@@ -24,7 +38,9 @@ def merge_regions(labels, lab, threshold):
         np.stack((labels[:, :-1], labels[:, 1:]), axis=-1).reshape(-1, 2),
         np.stack((labels[:-1, :], labels[1:, :]), axis=-1).reshape(-1, 2),
     ])
-    edges = edges[edges[:, 0] != edges[:, 1]]
+    edges = edges[(edges[:, 0] != edges[:, 1]) & (edges >= 0).all(axis=1)]
+    if parts is not None:
+        edges = edges[parts[edges[:, 0]] == parts[edges[:, 1]]]
     edges = np.unique(np.sort(edges, axis=1), axis=0)
     heap = []
 
@@ -67,8 +83,11 @@ def merge_regions(labels, lab, threshold):
     for node in range(len(parent)):
         while parent[node] != parent[parent[node]]:
             parent[node] = parent[parent[node]]
-    _, compact = np.unique(parent[labels], return_inverse=True)
-    return compact.reshape(labels.shape)
+    visible = labels >= 0
+    result = np.full_like(labels, -1)
+    roots, compact = np.unique(parent[labels[visible]], return_inverse=True)
+    result[visible] = compact
+    return result, None if parts is None else parts[roots]
 
 
 def to_uint8(rgb):

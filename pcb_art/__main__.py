@@ -20,10 +20,12 @@ def main():
     parser.add_argument('--compactness', type=float, default=9)
     parser.add_argument('--merge-delta-e', type=float, default=6)
     parser.add_argument('--geometry', action='store_true')
+    parser.add_argument('--remove-background', action='store_true')
     args = parser.parse_args()
     opened = Image.fromarray(astronaut()) if args.demo else Image.open(args.image)
     with opened as image:
-        result = analyze(image, args.mask, args.segments, args.compactness, args.merge_delta_e)
+        result = analyze(image, args.mask, args.segments, args.compactness, args.merge_delta_e,
+                         remove_background=args.remove_background)
     if args.geometry:
         geometry = build_geometry(result)
         (args.output).mkdir(parents=True, exist_ok=True)

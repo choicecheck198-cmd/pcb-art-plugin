@@ -10,7 +10,8 @@ from skimage.color import lab2rgb, rgb2lab
 from skimage.segmentation import slic
 
 from .palette import match_palette
-from .segmentation import merge_regions, region_statistics, to_uint8
+from .segmentation import merge_regions, region_statistics, split_by_part, to_uint8
+from .styleanime import PART_NAMES, parse_parts
 
 ROOT = Path(__file__).resolve().parents[1]
 MASKS = ('purple', 'green', 'blue', 'red', 'white', 'yellow', 'black')
@@ -24,9 +25,16 @@ class Analysis:
     labels: np.ndarray
     recipes: list
     report: dict
+    contour: np.ndarray | None = None
+
+    def contour_preview(self):
+        import cv2
+        preview = self.mapped.copy()
+        cv2.polylines(preview, [self.contour], True, (62, 29, 104, 255), 2, cv2.LINE_AA)
+        return preview
 
 
-def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6):
+def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6, remove_background=False):
     if mask not in MASKS:
         raise ValueError('Choose exactly one V2 solder-mask color.')
     if not 2 <= segments <= 5000 or not .1 <= compactness <= 100 or not 0 <= merge_delta_e <= 30:
@@ -39,10 +47,19 @@ def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6):
         raise ValueError('Image aspect ratio is too extreme.')
     background = Image.new('RGBA', photo.size, 'white')
     rgb = np.asarray(Image.alpha_composite(background, photo).convert('RGB'))
+    parts = parse_parts(rgb)
+    contour = foreground = None
+    if remove_background:
+        from .anime import extract_character
+        foreground, contour = extract_character(rgb, np.asarray(photo.getchannel('A')))
     lab = rgb2lab(rgb)
     initial = slic(rgb, n_segments=segments, compactness=compactness, sigma=.7,
-                   convert2lab=True, start_label=0, enforce_connectivity=True)
-    labels = merge_regions(initial, lab, merge_delta_e)
+                   convert2lab=True, start_label=0, enforce_connectivity=True, mask=foreground)
+    superpixels = int(initial.max()) + 1
+    part_ids = None
+    if parts is not None:
+        initial, part_ids = split_by_part(initial, parts)
+    labels, region_parts = merge_regions(initial, lab, merge_delta_e, part_ids)
     counts, totals = region_statistics(labels, lab)
     means = totals / counts[:, None]
     palette = json.loads((ROOT/'palettes'/f'{mask}.json').read_text(encoding='utf-8'))
@@ -52,7 +69,8 @@ def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6):
     region_rgb = to_uint8(lab2rgb(means[None, :, :])[0])
     report = {
         'input_size_wh': list(photo.size),
-        'initial_superpixels': int(initial.max())+1,
+        'initial_superpixels': superpixels,
+        'face_parsing': {'model': 'StyleAnime', 'status': 'active' if parts is not None else 'missing_weights'},
         'merged_regions': len(counts),
         'parameters': dict(segments=segments, compactness=compactness, merge_delta_e=merge_delta_e),
         'palette': stats,
@@ -62,7 +80,18 @@ def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6):
             for i, recipe in enumerate(recipes)
         ],
     }
-    return Analysis(rgb, region_rgb[labels], mapped[labels], labels, recipes, report)
+    if region_parts is not None:
+        for entry, part in zip(report['selected_regions'], region_parts):
+            entry['part'] = PART_NAMES[part]
+        report['face_parsing']['parts'] = [PART_NAMES[part] for part in np.unique(region_parts)]
+    partition, matched = region_rgb[labels], mapped[labels]
+    if foreground is not None:
+        alpha = foreground.astype(np.uint8) * 255
+        partition = np.dstack((partition, alpha))
+        matched = np.dstack((matched, alpha))
+        report['character'] = dict(model='IS-Net', pixels=int(foreground.sum()),
+                                   vertices=len(contour))
+    return Analysis(rgb, partition, matched, labels, recipes, report, contour)
 
 
 def save_analysis(analysis, output):
