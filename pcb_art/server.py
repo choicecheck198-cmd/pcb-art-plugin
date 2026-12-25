@@ -9,6 +9,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from PIL import Image
 
+from .eda import write_board
 from .geometry import build_geometry
 from .pipeline import ROOT, analyze
 
@@ -60,7 +61,14 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get('Content-Type') != 'application/octet-stream':
             self.send_error(415)
             return
-        query = parse_qs(route.query)
+        query = parse_qs(route.query, keep_blank_values=True)
+        write = query.get('write', ['0'])
+        if write not in (['0'], ['1']):
+            self.send_error(400)
+            return
+        if write == ['1'] and (not origin or self.headers.get('Host') != '127.0.0.1:8765'):
+            self.send_error(403)
+            return
         try:
             length = int(self.headers.get('Content-Length', '0'))
             if not 0 < length <= 12*1024*1024:
@@ -74,10 +82,13 @@ class Handler(BaseHTTPRequestHandler):
             self.json_reply(400, {'error': str(err) or '无法解析图片或参数。'})
             return
         analysis.report['geometry'] = geometry['summary']
-        self.json_reply(200, dict(
+        result = dict(
             original=png_data(analysis.original), regions=png_data(analysis.partition),
             matched=png_data(analysis.mapped), report=analysis.report, geometry=geometry,
-        ))
+        )
+        if write == ['1']:
+            result['board'] = write_board(geometry)
+        self.json_reply(200, result)
 
 
 def main():

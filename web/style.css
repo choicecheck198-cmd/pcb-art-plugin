@@ -6,6 +6,10 @@ h1{font-size:clamp(26px,5vw,42px);margin:0;line-height:1.15;letter-spacing:-.04e
 header p,#status{color:#55536b}
 .controls{display:flex;gap:20px;flex-wrap:wrap;padding:18px;border:1px solid #ded9eb;border-radius:14px;background:#fff}
 label{display:grid;gap:8px;font-weight:650}
+.auto-write{align-self:center;grid-template-columns:auto 1fr;align-items:center;gap:4px 8px;cursor:pointer}
+.auto-write input{min-height:0;width:18px;height:18px;accent-color:#4d347a}
+.auto-write small{grid-column:2;font-weight:400;color:#55536b}
+#status{overflow-wrap:anywhere}
 input,select{font:inherit;max-width:100%;min-height:42px;color:#30244c}
 select{border:1px solid #bcb0d3;border-radius:8px;padding:0 14px;background:#fbfaff}
 input::file-selector-button,.exports a{border:0;border-radius:8px;background:#4d347a;color:#fff;text-decoration:none;padding:9px 14px;cursor:pointer}
