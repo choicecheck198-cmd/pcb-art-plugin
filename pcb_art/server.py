@@ -72,8 +72,11 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(415)
             return
         query = parse_qs(route.query, keep_blank_values=True)
-        if set(query) - {'mask', 'background'} or query.get('background', ['0']) not in (['0'], ['1']):
-            self.send_error(400)
+        if (set(query) - {'mask', 'background', 'styleanime'}
+                or len(query.get('mask', [])) != 1
+                or any(query[key] not in (['0'], ['1'])
+                       for key in ('background', 'styleanime') if key in query)):
+            self.json_reply(400, {'error': '分区参数无效，请刷新工作台，重新选择阻焊颜色和图片。'})
             return
         try:
             length = int(self.headers.get('Content-Length', '0'))
@@ -82,7 +85,8 @@ class Handler(BaseHTTPRequestHandler):
             mask, = query.get('mask', [])
             payload = self.rfile.read(length)
             with ANALYSIS_LOCK, Image.open(BytesIO(payload)) as image:
-                analysis = analyze(image, mask, remove_background=query.get('background') == ['1'])
+                analysis = analyze(image, mask, remove_background=query.get('background') == ['1'],
+                                   use_styleanime=query.get('styleanime') != ['0'])
                 geometry = build_geometry(analysis)
         except (ValueError, OSError, Image.DecompressionBombError) as err:
             self.json_reply(400, {'error': str(err) or '无法解析图片或参数。'})

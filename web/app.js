@@ -1,6 +1,7 @@
 const fileInput = document.querySelector('#file');
 const mask = document.querySelector('#mask');
 const removeBackground = document.querySelector('#remove-background');
+const styleAnime = document.querySelector('#styleanime');
 const replaceOutline = document.querySelector('#replace-outline');
 const outlineOptions = document.querySelector('#outline-options');
 const target = document.querySelector('#target');
@@ -29,21 +30,23 @@ function showError(error) {
 function showPreview(result) {
   for (const id of ['original','regions','matched']) document.getElementById(id).src = result[id];
   removeBackground.checked = Boolean(result.geometry.outlineMm);
+  styleAnime.checked = result.report.face_parsing?.status !== 'disabled';
   for (const id of ['regions','matched']) {
     document.getElementById(id).classList.toggle('cutout', removeBackground.checked);
   }
+  const palette = result.report.palette;
+  const title = `${palette.version} 色卡匹配`;
   document.getElementById('matched-caption').textContent = removeBackground.checked
-    ? 'V2 色卡匹配与板框预览' : 'V2 色卡匹配';
+    ? title + '与板框预览' : title;
   if (result.outlined) document.getElementById('matched').src = result.outlined;
   document.querySelector('#matched-download').href = result.matched;
   setDownload('report-download', result.report);
   setDownload('geometry-download', result.geometry);
-  const palette = result.report.palette;
   mask.value = palette.key;
-  status.textContent = `${palette.name}阻焊 · ${result.report.merged_regions} 个区域 · ${palette.distinct_colors} 种匹配色 · 平均 ΔE₀₀ ${palette.mean_delta_e.toFixed(2)}`;
+  status.textContent = `${palette.name}阻焊 ${palette.version} · ${result.report.merged_regions} 个区域 · ${palette.distinct_colors} 种匹配色 · 平均 ΔE₀₀ ${palette.mean_delta_e.toFixed(2)}`;
   if (result.report.character) status.textContent += ` · 人物板框 ${result.report.character.vertices} 个顶点`;
   if (result.report.face_parsing?.status === 'missing_weights') {
-    status.textContent += ' · 缺少 StyleAnime 权重，当前沿用原有分区。';
+    status.textContent += ' · 未找到作者权重 models/pretrained_anime_parsing.pth，已使用普通分区。';
   } else if (result.report.face_parsing?.status === 'active') {
     status.textContent += ' · 已按 StyleAnime 部件分区';
   }
@@ -91,13 +94,16 @@ async function analyzeFile() {
   }
   const request = new AbortController();
   pending = request;
-  status.textContent = '正在解析面部部件、分区并匹配色卡…';
+  status.textContent = styleAnime.checked ? '正在解析面部部件、分区并匹配色卡…' : '正在分区并匹配色卡…';
   try {
-    const query = new URLSearchParams({mask:mask.value, background:removeBackground.checked ? '1' : '0'});
+    const query = new URLSearchParams({
+      mask:mask.value, background:removeBackground.checked ? '1' : '0',
+      styleanime:styleAnime.checked ? '1' : '0',
+    });
     const response = await fetch('/analyze?' + query, {
       method:'POST', headers:{'Content-Type':'application/octet-stream'}, body:file, signal:request.signal,
     });
-    const result = await response.json();
+    const result = await readApiResponse(response);
     if (!response.ok) throw new Error(result.error || '图片分析失败。');
     if (pending !== request) return;
     showPreview(result);
@@ -109,11 +115,18 @@ async function analyzeFile() {
   }
 }
 
+async function readApiResponse(response) {
+  if (!response.headers.get('content-type')?.includes('application/json')) {
+    throw new Error(`工作台返回了非预期内容（HTTP ${response.status}），请刷新页面后重试，若仍失败请重启工作台。`);
+  }
+  return response.json();
+}
+
 async function requestEDA(path, body, signal) {
   const response = await fetch(path, {
     method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body), signal,
   });
-  const data = await response.json();
+  const data = await readApiResponse(response);
   if (!response.ok) throw Object.assign(new Error(data.error), {steps:data.steps});
   return data;
 }
@@ -172,7 +185,7 @@ async function refreshTargets(manual = false) {
 
 async function importBoard() {
   if (write.disabled || !token) return;
-  const controls = [fileInput, mask, target, refresh, write, removeBackground, replaceOutline];
+  const controls = [fileInput, mask, target, refresh, write, removeBackground, styleAnime, replaceOutline];
   controls.forEach(control => control.disabled = true);
   lastTarget = boards[target.value];
   details.hidden = true;
@@ -198,6 +211,7 @@ fileInput.addEventListener('change', () => {
 });
 mask.addEventListener('change', analyzeFile);
 removeBackground.addEventListener('change', analyzeFile);
+styleAnime.addEventListener('change', analyzeFile);
 replaceOutline.addEventListener('change', updateWriteButton);
 target.addEventListener('change', () => {
   replaceOutline.checked = false;

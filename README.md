@@ -1,6 +1,6 @@
 # PCB 图像工坊
 
-导入图片后自动生成颜色与明度分区图、V2 色卡匹配图和 EDA 图层数据。每次转换只使用一张阻焊色卡，默认选紫色。界面由本机 Python 服务提供，图片在内存中处理。
+导入图片后自动生成颜色与明度分区图、色卡匹配图和 EDA 图层数据。每次转换只使用一张阻焊色卡，默认选紫色。界面由本机 Python 服务提供，图片在内存中处理。
 
 ## 运行
 
@@ -12,6 +12,8 @@ python -m venv .venv
 & ./.venv/Scripts/python.exe -m pcb_art.anime
 ./start.ps1
 ```
+
+启动脚本会在后台运行服务，确认首页可访问后退出。关闭终端后仍可访问。电脑重启或服务退出后，在工程目录再次运行 `./start.ps1` 即可恢复。重复运行会先检查已有服务。请求记录和错误见 `runs/server.err.log`，上次启动的记录见 `runs/server.previous.log`。
 
 1. 启动嘉立创 EDA 专业版桌面端的半离线模式，确认 PowerShell 7 的 `pwsh` 和 `lceda-pro` 在 PATH 中。打开 [本地工作台](http://127.0.0.1:8765/)，先选一张阻焊色卡再导入图片。
    上传图片或切换色卡只更新预览。打开目标 PCB 编辑页，核对网页中显示的工程和板名。多个窗口同时打开时，请在下拉框中选择目标。切换 PCB 后点击「刷新目标」。
@@ -48,14 +50,14 @@ python -m venv .venv
 | [pipeline.py](pcb_art/pipeline.py) | `analyze()` 处理导入图片、读取 EXIF 方向、转换 Lab、调用 SLIC，再编排分区合并和匹配。透明区域以白色作为输入背景。 |
 | [segmentation.py](pcb_art/segmentation.py) | `merge_regions()` 从上下左右接触的超像素构建邻接关系，按 CIEDE2000 色差从小到大合并，并在每次合并后更新区域 Lab 均值。 |
 | [palette.py](pcb_art/palette.py) | `match_palette()` 计算每个区域的 Lab 均值与所选色卡所有样块的 ΔE₀₀，取色差最小的样块编号。输出匹配色、样块编号和逐像素 ΔE₀₀ 汇总。 |
-| [palettes/](palettes/) | 七份独立的 V2 渲染色卡。记录样块编号、原始渲染 RGB / Lab / HEX、对应图层配方及源渲染 SHA-256。 |
-| [geometry.py](pcb_art/geometry.py) | `build_geometry()` 将匹配编号转换成铜、阻焊开窗与单色丝印位图，再归并成 EDA 矢量矩形。标准点阵为 0.48 mm，DE 配方为 1.8 mm，并按 V2 规则保留露铜周围的丝印避让。 |
+| [palettes/](palettes/) | 七份独立渲染色卡。紫色采用 V6，其余六种采用 V2。记录样块编号、原始渲染 RGB / Lab / HEX、对应图层配方及源渲染 SHA-256。 |
+| [geometry.py](pcb_art/geometry.py) | `build_geometry()` 将匹配编号转换成铜、阻焊开窗与单色丝印位图，再归并成 EDA 矢量矩形。紫色 V6 使用 0.32 mm 点阵，DE 内部的露铜与丝印共边。工厂 CAM 可能裁切共边处的丝印。V2 色卡使用 0.48 mm 点阵，DE 为 1.8 mm，并保留丝印避让。 |
 | [server.py](pcb_art/server.py)、[web/app.js](web/app.js) | 本机图片导入、三图预览和 JSON 下载。导入时自动完成当前色卡的处理。 |
 | [eda.py](pcb_art/eda.py)、[current.js](eda/current.js)、[draw.js](eda/draw.js) | 网页导入时通过 CLI 读取当前 PCB，核对目标后写入图元并保存。独立命令行示例使用 [new-board.ps1](eda/new-board.ps1) 创建新工程。 |
 | [capture.js](eda/capture.js) | EDA 3D 画布导出脚本模板。CLI 注入 `identity`、`outputPath` 后执行，采集前在预览右侧设置板色。 |
 | [extension/index.js](extension/index.js) | EDA 的 PCB 菜单入口。菜单打开工作台，算法由 Python 服务执行。 |
 
-人物示例从 722 个超像素合并成 194 个区域，紫色 V2 色卡命中 40 种颜色。分区图用区域 Lab 均值填色，匹配图用色卡里的实际渲染 RGB 填色。通过样块编号生成的点阵仍会在 EDA 3D 中清晰可见。结构验证覆盖图层与 3D 预览，生产尺寸与间距仍需按制造要求验证。
+V2 人物示例从 722 个超像素合并成 194 个区域，紫色 V2 色卡命中 40 种颜色。分区图用区域 Lab 均值填色，匹配图用色卡里的实际渲染 RGB 填色。通过样块编号生成的点阵仍会在 EDA 3D 中清晰可见。结构验证覆盖图层与 3D 预览，生产尺寸与间距仍需按制造要求验证。
 
 ## 扩展位置
 

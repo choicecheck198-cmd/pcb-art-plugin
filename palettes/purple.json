@@ -1,26 +1,28 @@
 {
   "name": "紫色",
   "key": "purple",
-  "sha256": "dfe18dc62a532e2df508684ba2f56ca52f7a3ff6030effda791065060570e4c8",
+  "sha256": "7ec1c4c7e2d5fbe9426621c2067f3c2b212c15940126236266a0ee817a6bf572",
+  "version": "V6",
+  "artwork_cell_mm": 0.32,
   "records": [
     {
       "sample_id": "AB-10",
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        35.0141,
-        0.8899,
-        35.8057
+        34.7496,
+        0.8404,
+        35.669
       ],
       "hex": "#230124",
       "lab": [
-        4.545,
-        21.6853,
-        -14.5322
+        4.4861,
+        21.5206,
+        -14.5205
       ]
     },
     {
@@ -28,19 +30,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        45.9661,
-        1.8677,
-        42.0228
+        44.8314,
+        1.7222,
+        41.3928
       ],
-      "hex": "#2E022A",
+      "hex": "#2D0229",
       "lab": [
-        7.1186,
-        27.5206,
-        -15.1202
+        6.8148,
+        27.0936,
+        -15.1382
       ]
     },
     {
@@ -48,19 +50,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        56.084,
-        2.7716,
-        47.7722
+        55.5874,
+        2.6622,
+        47.5064
       ],
       "hex": "#380330",
       "lab": [
-        9.9155,
-        30.6712,
-        -14.8447
+        9.7689,
+        30.5576,
+        -14.887
       ]
     },
     {
@@ -68,19 +70,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        65.2245,
-        3.5776,
-        53.0113
+        64.7446,
+        3.4595,
+        52.727
       ],
-      "hex": "#410435",
+      "hex": "#410335",
       "lab": [
-        12.3941,
-        33.43,
-        -14.6387
+        12.2543,
+        33.3147,
+        -14.6594
       ]
     },
     {
@@ -88,19 +90,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        76.1993,
-        4.5607,
-        59.3468
+        75.0123,
+        4.3696,
+        58.6254
       ],
-      "hex": "#4C053B",
+      "hex": "#4B043B",
       "lab": [
-        15.2944,
-        36.7436,
-        -14.4712
+        14.9725,
+        36.4096,
+        -14.4799
       ]
     },
     {
@@ -108,19 +110,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        83.5955,
-        5.268,
-        63.6788
+        83.3005,
+        5.2012,
+        63.4944
       ],
-      "hex": "#540540",
+      "hex": "#53053F",
       "lab": [
-        17.2148,
-        38.9612,
-        -14.4146
+        17.1343,
+        38.8829,
+        -14.4155
       ]
     },
     {
@@ -128,19 +130,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        92.6101,
-        6.131,
-        68.8474
+        92.798,
+        6.1225,
+        68.9632
       ],
       "hex": "#5D0645",
       "lab": [
-        19.5088,
-        41.6326,
-        -14.2991
+        19.5542,
+        41.6961,
+        -14.3056
       ]
     },
     {
@@ -148,19 +150,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        102.6601,
-        7.0822,
-        74.3848
+        102.6844,
+        7.0691,
+        74.4153
       ],
       "hex": "#67074A",
       "lab": [
-        22.0081,
-        44.5592,
-        -14.0592
+        22.0137,
+        44.572,
+        -14.0709
       ]
     },
     {
@@ -168,19 +170,19 @@
       "material_a": "A",
       "material_b": "B",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        112.2942,
-        8.0243,
-        80.1332
+        112.5349,
+        8.0521,
+        80.2855
       ],
-      "hex": "#700850",
+      "hex": "#710850",
       "lab": [
-        24.3871,
-        47.3888,
-        -14.1108
+        24.4468,
+        47.4594,
+        -14.117
       ]
     },
     {
@@ -208,19 +210,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        40.426,
-        17.9952,
-        37.5078
+        40.189,
+        17.6858,
+        37.3914
       ],
-      "hex": "#281226",
+      "hex": "#281225",
       "lab": [
-        9.2309,
-        15.2503,
-        -8.5031
+        9.1037,
+        15.3376,
+        -8.615
       ]
     },
     {
@@ -228,19 +230,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        55.8359,
-        35.8525,
-        44.9492
+        55.6205,
+        35.5767,
+        44.8542
       ],
       "hex": "#38242D",
       "lab": [
-        16.8838,
-        11.2129,
-        -2.1494
+        16.7704,
+        11.2864,
+        -2.2532
       ]
     },
     {
@@ -248,19 +250,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        71.1914,
-        53.2104,
-        52.3
+        71.8807,
+        53.9902,
+        52.6172
       ],
-      "hex": "#473534",
+      "hex": "#483635",
       "lab": [
-        24.2036,
-        7.8846,
-        3.6776
+        24.5266,
+        7.7417,
+        3.9382
       ]
     },
     {
@@ -268,19 +270,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        86.7445,
-        71.4918,
-        60.1173
+        84.7484,
+        69.117,
+        59.0642
       ],
-      "hex": "#57473C",
+      "hex": "#55453B",
       "lab": [
-        31.6034,
-        4.497,
-        9.2574
+        30.6569,
+        4.9232,
+        8.5794
       ]
     },
     {
@@ -288,19 +290,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        100.1935,
-        87.321,
-        66.7839
+        100.6477,
+        87.8365,
+        66.9589
       ],
-      "hex": "#645743",
+      "hex": "#655843",
       "lab": [
-        37.8278,
-        1.7862,
-        13.8794
+        38.0287,
+        1.7023,
+        14.0532
       ]
     },
     {
@@ -308,19 +310,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        112.4481,
-        101.7652,
-        72.8946
+        113.3032,
+        102.8224,
+        73.3153
       ],
-      "hex": "#706649",
+      "hex": "#716749",
       "lab": [
-        43.376,
-        -0.5351,
-        17.8956
+        43.7729,
+        -0.722,
+        18.1923
       ]
     },
     {
@@ -328,19 +330,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        128.5411,
-        120.7035,
-        80.8817
+        127.4286,
+        119.436,
+        80.3326
       ],
-      "hex": "#817951",
+      "hex": "#7F7750",
       "lab": [
-        50.484,
-        -3.3935,
-        22.9588
+        50.0103,
+        -3.2249,
+        22.63
       ]
     },
     {
@@ -348,19 +350,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        143.4281,
-        138.2452,
-        87.7872
+        142.0383,
+        136.6428,
+        87.1072
       ],
-      "hex": "#8F8A58",
+      "hex": "#8E8957",
       "lab": [
-        56.9064,
-        -5.966,
-        27.7185
+        56.3218,
+        -5.7549,
+        27.3131
       ]
     },
     {
@@ -368,19 +370,19 @@
       "material_a": "A",
       "material_b": "C",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        157.4096,
-        154.7413,
-        94.4132
+        157.6808,
+        155.0677,
+        94.5493
       ],
-      "hex": "#9D9B5E",
+      "hex": "#9E9B5F",
       "lab": [
-        62.829,
-        -8.2703,
-        31.9728
+        62.9447,
+        -8.3167,
+        32.0524
       ]
     },
     {
@@ -392,15 +394,15 @@
       "minority_square_side_mm": "",
       "silk_clearance_mm": "",
       "rgb": [
-        122.4118,
+        122.3907,
         9.0,
         86.0
       ],
       "hex": "#7A0956",
       "lab": [
-        26.8375,
-        50.3106,
-        -14.0787
+        26.8331,
+        50.3057,
+        -14.0858
       ]
     },
     {
@@ -408,19 +410,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        43.3544,
-        16.9299,
-        33.323
+        43.5431,
+        17.1262,
+        33.3559
       ],
-      "hex": "#2B1121",
+      "hex": "#2C1121",
       "lab": [
-        9.2532,
-        16.277,
-        -5.2739
+        9.3378,
+        16.2338,
+        -5.1674
       ]
     },
     {
@@ -428,19 +430,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        64.5731,
-        35.7882,
-        37.3771
+        63.0496,
+        34.3712,
+        37.0847
       ],
-      "hex": "#412425",
+      "hex": "#3F2225",
       "lab": [
-        17.8936,
-        13.9381,
-        4.8152
+        17.2645,
+        14.1253,
+        4.0983
       ]
     },
     {
@@ -448,19 +450,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        84.0423,
-        53.738,
-        41.633
+        83.7803,
+        53.4918,
+        41.5487
       ],
-      "hex": "#54362A",
+      "hex": "#54352A",
       "lab": [
-        25.7604,
-        11.9594,
-        13.1575
+        25.6545,
+        11.9832,
+        13.0652
       ]
     },
     {
@@ -468,19 +470,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        103.9394,
-        72.0671,
-        46.4962
+        102.6502,
+        70.8752,
+        46.1972
       ],
-      "hex": "#68482E",
+      "hex": "#67472E",
       "lab": [
-        33.5303,
-        10.3396,
-        20.6793
+        33.034,
+        10.4414,
+        20.1982
       ]
     },
     {
@@ -488,19 +490,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        126.2893,
-        92.6668,
-        51.9243
+        123.7056,
+        90.2874,
+        51.3515
       ],
-      "hex": "#7E5D34",
+      "hex": "#7C5A33",
       "lab": [
-        41.9631,
-        8.7674,
-        28.5334
+        41.0041,
+        8.942,
+        27.6244
       ]
     },
     {
@@ -508,19 +510,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        139.3325,
-        104.7255,
-        54.5782
+        139.2183,
+        104.618,
+        54.5428
       ],
       "hex": "#8B6937",
       "lab": [
-        46.7611,
-        7.8774,
-        33.157
+        46.7188,
+        7.8851,
+        33.123
       ]
     },
     {
@@ -528,19 +530,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        156.4101,
-        120.6294,
-        57.164
+        156.1663,
+        120.4034,
+        57.0827
       ],
-      "hex": "#9C7939",
+      "hex": "#9C7839",
       "lab": [
-        52.941,
-        6.6681,
-        39.4352
+        52.8534,
+        6.6809,
+        39.3699
       ]
     },
     {
@@ -548,19 +550,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        171.5445,
-        134.7989,
-        58.8766
+        171.0581,
+        134.3523,
+        58.7639
       ],
-      "hex": "#AC873B",
+      "hex": "#AB863B",
       "lab": [
-        58.3276,
-        5.594,
-        45.0499
+        58.1576,
+        5.6188,
+        44.9026
       ]
     },
     {
@@ -568,19 +570,19 @@
       "material_a": "A",
       "material_b": "D",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        186.2246,
-        148.548,
-        60.2088
+        186.0072,
+        148.3488,
+        60.1489
       ],
-      "hex": "#BA953C",
+      "hex": "#BA943C",
       "lab": [
-        63.4666,
-        4.5929,
-        50.4306
+        63.3918,
+        4.6026,
+        50.3714
       ]
     },
     {
@@ -608,19 +610,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        49.5167,
-        26.8357,
-        53.6623
+        48.8439,
+        26.1474,
+        53.0218
       ],
-      "hex": "#321B36",
+      "hex": "#311A35",
       "lab": [
-        13.859,
-        16.7054,
-        -13.0294
+        13.542,
+        16.7554,
+        -13.0728
       ]
     },
     {
@@ -628,19 +630,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        73.9795,
-        53.4478,
-        77.1402
+        73.1323,
+        52.538,
+        76.3071
       ],
-      "hex": "#4A354D",
+      "hex": "#49354C",
       "lab": [
-        25.5036,
-        14.0348,
-        -10.941
+        25.1132,
+        14.108,
+        -10.9937
       ]
     },
     {
@@ -648,19 +650,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        98.5541,
-        80.8124,
-        101.4192
+        97.5127,
+        79.6964,
+        100.4069
       ],
-      "hex": "#635165",
+      "hex": "#625064",
       "lab": [
-        36.8042,
-        11.5041,
-        -9.1538
+        36.3491,
+        11.5804,
+        -9.2174
       ]
     },
     {
@@ -668,19 +670,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        120.8819,
-        105.677,
-        123.8974
+        118.571,
+        103.1432,
+        121.6976
       ],
-      "hex": "#796A7C",
+      "hex": "#77677A",
       "lab": [
-        46.6459,
-        9.5753,
-        -7.9008
+        45.6595,
+        9.7681,
+        -8.0792
       ]
     },
     {
@@ -688,19 +690,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        144.5764,
-        132.0625,
-        147.0819
+        143.4894,
+        130.885,
+        146.0892
       ],
-      "hex": "#918493",
+      "hex": "#8F8392",
       "lab": [
-        56.6936,
-        7.5976,
-        -6.3202
+        56.2511,
+        7.6798,
+        -6.4149
       ]
     },
     {
@@ -708,19 +710,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        160.5064,
-        149.7748,
-        162.6444
+        161.1187,
+        150.4327,
+        163.2879
       ],
       "hex": "#A196A3",
       "lab": [
-        63.259,
-        6.3725,
-        -5.316
+        63.504,
+        6.3485,
+        -5.3107
       ]
     },
     {
@@ -728,19 +730,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        183.7374,
-        175.6406,
-        185.3448
+        184.1318,
+        176.0507,
+        185.7619
       ],
-      "hex": "#B8B0B9",
+      "hex": "#B8B0BA",
       "lab": [
-        72.6181,
-        4.6724,
-        -3.9119
+        72.7682,
+        4.6663,
+        -3.9159
       ]
     },
     {
@@ -748,19 +750,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        208.5276,
-        203.2441,
-        209.343
+        206.9104,
+        201.4104,
+        207.7537
       ],
-      "hex": "#D1CBD1",
+      "hex": "#CFC9D0",
       "lab": [
-        82.3435,
-        2.9261,
-        -2.3787
+        81.7073,
+        3.05,
+        -2.477
       ]
     },
     {
@@ -768,19 +770,19 @@
       "material_a": "A",
       "material_b": "E",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        230.587,
-        227.8043,
-        231.013
+        231.2815,
+        228.5436,
+        231.6954
       ],
-      "hex": "#E7E4E7",
+      "hex": "#E7E5E8",
       "lab": [
-        90.8118,
-        1.5083,
-        -1.228
+        91.0672,
+        1.4822,
+        -1.2051
       ]
     },
     {
@@ -792,15 +794,15 @@
       "minority_square_side_mm": "",
       "silk_clearance_mm": "",
       "rgb": [
-        202.825,
-        163.9867,
-        62.4801
+        202.7701,
+        163.9433,
+        62.4567
       ],
       "hex": "#CBA43E",
       "lab": [
-        69.1648,
-        3.6251,
-        55.9319
+        69.1479,
+        3.6233,
+        55.9227
       ]
     },
     {
@@ -808,19 +810,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        128.2866,
-        26.0944,
-        88.2424
+        128.2547,
+        26.1974,
+        88.2432
       ],
       "hex": "#801A58",
       "lab": [
-        29.5742,
-        47.8761,
-        -11.2662
+        29.5795,
+        47.835,
+        -11.2593
       ]
     },
     {
@@ -828,19 +830,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        134.2977,
-        43.051,
-        90.4629
+        134.3313,
+        43.3485,
+        90.4815
       ],
       "hex": "#862B5A",
       "lab": [
-        33.0746,
-        43.4888,
-        -7.3122
+        33.1282,
+        43.3726,
+        -7.2432
       ]
     },
     {
@@ -848,19 +850,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        140.7081,
-        60.7134,
-        92.8196
+        141.0094,
+        61.7915,
+        92.9814
       ],
-      "hex": "#8D3D5D",
+      "hex": "#8D3E5D",
       "lab": [
-        37.3583,
-        37.5215,
-        -2.3326
+        37.6218,
+        37.0954,
+        -2.0414
       ]
     },
     {
@@ -868,19 +870,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        146.2703,
-        77.176,
-        94.7802
+        146.029,
+        76.3858,
+        94.687
       ],
-      "hex": "#924D5F",
+      "hex": "#924C5F",
       "lab": [
-        41.6763,
-        31.0195,
-        2.8415
+        41.4659,
+        31.3518,
+        2.5906
       ]
     },
     {
@@ -888,19 +890,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        151.3464,
-        94.133,
-        96.5257
+        150.9458,
+        92.7745,
+        96.3638
       ],
-      "hex": "#975E61",
+      "hex": "#975D60",
       "lab": [
-        46.3079,
-        23.6711,
-        8.485
+        45.9286,
+        24.2659,
+        8.039
       ]
     },
     {
@@ -908,19 +910,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        154.6334,
-        106.0578,
-        97.3914
+        154.4345,
+        105.5814,
+        97.3171
       ],
-      "hex": "#9B6A61",
+      "hex": "#9A6A61",
       "lab": [
-        49.6463,
-        18.2734,
-        12.7053
+        49.5023,
+        18.456,
+        12.5456
       ]
     },
     {
@@ -928,19 +930,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        159.3487,
-        123.1734,
-        98.6774
+        158.8805,
+        121.6273,
+        98.5223
       ],
-      "hex": "#9F7B63",
+      "hex": "#9F7A63",
       "lab": [
-        54.5657,
-        10.5859,
-        18.7916
+        54.1112,
+        11.2519,
+        18.2557
       ]
     },
     {
@@ -948,19 +950,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        163.9885,
-        140.6567,
-        100.0321
+        163.374,
+        138.6148,
+        99.8756
       ],
-      "hex": "#A48D64",
+      "hex": "#A38B64",
       "lab": [
-        59.6729,
-        2.8491,
-        24.9435
+        59.0657,
+        3.7101,
+        24.2162
       ]
     },
     {
@@ -968,19 +970,19 @@
       "material_a": "B",
       "material_b": "C",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        167.8094,
-        155.7189,
-        101.314
+        167.7958,
+        155.6645,
+        101.3083
       ],
       "hex": "#A89C65",
       "lab": [
-        64.1069,
-        -3.6713,
-        30.1049
+        64.0908,
+        -3.6483,
+        30.0869
       ]
     },
     {
@@ -1008,19 +1010,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        131.3315,
-        24.9189,
-        84.215
+        131.3503,
+        25.0224,
+        84.1587
       ],
       "hex": "#831954",
       "lab": [
-        29.8831,
-        48.569,
-        -8.0961
+        29.8955,
+        48.5364,
+        -8.0399
       ]
     },
     {
@@ -1028,19 +1030,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        142.7791,
-        44.0201,
-        82.6389
+        141.8137,
+        42.2517,
+        82.8334
       ],
-      "hex": "#8F2C53",
+      "hex": "#8E2A53",
       "lab": [
-        34.4848,
-        44.802,
-        -0.0032
+        34.0489,
+        45.2523,
+        -0.7873
       ]
     },
     {
@@ -1048,19 +1050,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        154.5547,
-        62.1848,
-        82.6012
+        154.1448,
+        61.4532,
+        82.6872
       ],
-      "hex": "#9B3E53",
+      "hex": "#9A3D53",
       "lab": [
-        39.5978,
-        40.468,
-        7.6328
+        39.3979,
+        40.6878,
+        7.2865
       ]
     },
     {
@@ -1068,19 +1070,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        166.4636,
-        79.9893,
-        83.2327
+        166.1203,
+        79.4337,
+        83.2342
       ],
-      "hex": "#A65053",
+      "hex": "#A64F53",
       "lab": [
-        44.9742,
-        35.8727,
-        14.9972
+        44.8084,
+        36.0333,
+        14.7612
       ]
     },
     {
@@ -1088,19 +1090,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        179.9077,
-        101.6811,
-        83.1407
+        178.5186,
+        99.2831,
+        83.3024
       ],
-      "hex": "#B46653",
+      "hex": "#B36353",
       "lab": [
-        51.5666,
-        29.5057,
-        24.1906
+        50.8454,
+        30.2674,
+        23.1176
       ]
     },
     {
@@ -1108,19 +1110,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        186.8596,
-        114.2372,
-        81.9775
+        186.4427,
+        113.5346,
+        82.0025
       ],
-      "hex": "#BB7252",
+      "hex": "#BA7252",
       "lab": [
-        55.3256,
-        25.3627,
-        29.8623
+        55.1098,
+        25.5792,
+        29.564
       ]
     },
     {
@@ -1128,19 +1130,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        192.7568,
-        127.965,
-        78.6713
+        192.9057,
+        128.2823,
+        78.616
       ],
       "hex": "#C1804F",
       "lab": [
-        59.2483,
-        19.9988,
-        36.6842
+        59.3416,
+        19.8826,
+        36.8307
       ]
     },
     {
@@ -1148,19 +1150,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        196.5299,
-        140.3368,
-        73.647
+        196.4836,
+        140.3128,
+        73.617
       ],
-      "hex": "#C58C4A",
+      "hex": "#C48C4A",
       "lab": [
-        62.6374,
-        14.4323,
-        43.4004
+        62.6259,
+        14.4235,
+        43.4008
       ]
     },
     {
@@ -1168,19 +1170,19 @@
       "material_a": "B",
       "material_b": "D",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        199.7645,
-        152.5411,
-        67.9387
+        199.6866,
+        152.4343,
+        67.9083
       ],
-      "hex": "#C89944",
+      "hex": "#C89844",
       "lab": [
-        65.9805,
-        8.789,
-        50.0138
+        65.945,
+        8.8114,
+        49.9868
       ]
     },
     {
@@ -1208,19 +1210,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        136.5358,
-        34.2216,
-        103.5658
+        136.5461,
+        34.2057,
+        103.534
       ],
       "hex": "#892268",
       "lab": [
-        32.7621,
-        49.3752,
-        -16.1761
+        32.7606,
+        49.3793,
+        -16.158
       ]
     },
     {
@@ -1228,19 +1230,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        151.0928,
-        60.0635,
-        121.8815
+        150.9046,
+        59.7036,
+        121.6497
       ],
       "hex": "#973C7A",
       "lab": [
-        39.9657,
-        45.3935,
-        -16.4237
+        39.8636,
+        45.4699,
+        -16.4394
       ]
     },
     {
@@ -1248,19 +1250,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        164.9742,
-        84.7518,
-        139.294
+        165.5647,
+        85.9216,
+        140.079
       ],
-      "hex": "#A5558B",
+      "hex": "#A6568C",
       "lab": [
-        47.4031,
-        40.1858,
-        -15.479
+        47.7527,
+        39.8935,
+        -15.4095
       ]
     },
     {
@@ -1268,19 +1270,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        178.8223,
-        109.9425,
-        156.7327
+        177.4709,
+        107.4644,
+        155.0405
       ],
-      "hex": "#B36E9D",
+      "hex": "#B16B9B",
       "lab": [
-        55.2049,
-        34.2026,
-        -13.7745
+        54.4327,
+        34.8075,
+        -13.9714
       ]
     },
     {
@@ -1288,19 +1290,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        191.3947,
-        133.3018,
-        172.8684
+        191.7964,
+        134.1221,
+        173.4192
       ],
-      "hex": "#BF85AD",
+      "hex": "#C086AD",
       "lab": [
-        62.5069,
-        28.4716,
-        -11.9063
+        62.7591,
+        28.2546,
+        -11.8358
       ]
     },
     {
@@ -1308,19 +1310,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        202.4966,
-        154.6321,
-        187.2443
+        202.8662,
+        155.3619,
+        187.7299
       ],
-      "hex": "#CA9BBB",
+      "hex": "#CB9BBC",
       "lab": [
-        69.1451,
-        23.1176,
-        -9.925
+        69.371,
+        22.9319,
+        -9.8538
       ]
     },
     {
@@ -1328,19 +1330,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        215.9219,
-        180.7203,
-        204.5844
+        214.9781,
+        178.946,
+        203.3441
       ],
-      "hex": "#D8B5CD",
+      "hex": "#D7B3CB",
       "lab": [
-        77.2271,
-        16.6538,
-        -7.2911
+        76.6741,
+        17.0647,
+        -7.4466
       ]
     },
     {
@@ -1348,19 +1350,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        228.8247,
-        205.633,
-        221.3779
+        227.6092,
+        203.3697,
+        219.8347
       ],
-      "hex": "#E5CEDD",
+      "hex": "#E4CBDC",
       "lab": [
-        84.9131,
-        10.77,
-        -4.8259
+        84.2132,
+        11.2776,
+        -5.0482
       ]
     },
     {
@@ -1368,19 +1370,19 @@
       "material_a": "B",
       "material_b": "E",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        241.359,
-        229.4832,
-        237.5829
+        241.3629,
+        229.5008,
+        237.6197
       ],
-      "hex": "#F1E5EE",
+      "hex": "#F1E6EE",
       "lab": [
-        92.2293,
-        5.4237,
-        -2.4874
+        92.2349,
+        5.4224,
+        -2.4984
       ]
     },
     {
@@ -1408,19 +1410,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        176.0137,
-        171.9359,
-        97.764
+        175.9435,
+        171.9405,
+        97.8439
       ],
       "hex": "#B0AC62",
       "lab": [
-        69.177,
-        -9.2995,
-        38.5307
+        69.1734,
+        -9.3228,
+        38.4842
       ]
     },
     {
@@ -1428,19 +1430,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        179.8235,
-        171.5198,
-        94.0817
+        179.5127,
+        171.5616,
+        94.3818
       ],
       "hex": "#B4AC5E",
       "lab": [
-        69.3379,
-        -7.8645,
-        40.6711
+        69.3265,
+        -7.9871,
+        40.4996
       ]
     },
     {
@@ -1448,19 +1450,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        184.5666,
-        172.0167,
-        91.3547
+        184.3603,
+        171.9983,
+        91.5006
       ],
-      "hex": "#B9AC5B",
+      "hex": "#B8AC5C",
       "lab": [
-        69.8486,
-        -6.3955,
-        42.7531
+        69.8274,
+        -6.4592,
+        42.6506
       ]
     },
     {
@@ -1468,19 +1470,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        189.926,
-        173.455,
-        88.8916
+        189.5779,
+        173.4149,
+        89.1209
       ],
       "hex": "#BEAD59",
       "lab": [
-        70.6778,
-        -5.1151,
-        45.0738
+        70.6388,
+        -5.2211,
+        44.9075
       ]
     },
     {
@@ -1488,19 +1490,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        195.7259,
-        174.8198,
-        86.0033
+        195.1657,
+        174.7234,
+        86.325
       ],
-      "hex": "#C4AF56",
+      "hex": "#C3AF56",
       "lab": [
-        71.5296,
-        -3.6215,
-        47.6056
+        71.4567,
+        -3.7821,
+        47.3531
       ]
     },
     {
@@ -1508,19 +1510,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        198.61,
-        174.7748,
-        83.5035
+        198.5828,
+        174.7182,
+        83.4219
       ],
-      "hex": "#C7AF54",
+      "hex": "#C7AF53",
       "lab": [
-        71.755,
-        -2.5681,
-        49.1281
+        71.7368,
+        -2.5559,
+        49.1453
       ]
     },
     {
@@ -1528,19 +1530,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        200.4857,
-        172.9664,
-        79.0505
+        200.5415,
+        172.9296,
+        78.9389
       ],
-      "hex": "#C8AD4F",
+      "hex": "#C9AD4F",
       "lab": [
-        71.4108,
-        -1.1374,
-        50.8775
+        71.4053,
+        -1.102,
+        50.9248
       ]
     },
     {
@@ -1548,19 +1550,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        201.1894,
-        169.8459,
-        73.3635
+        201.0903,
+        169.8166,
+        73.3796
       ],
       "hex": "#C9AA49",
       "lab": [
-        70.6106,
-        0.4363,
-        52.6247
+        70.5936,
+        0.4104,
+        52.596
       ]
     },
     {
@@ -1568,19 +1570,19 @@
       "material_a": "C",
       "material_b": "D",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        200.9883,
-        166.1449,
-        67.4628
+        201.0168,
+        166.0978,
+        67.3517
       ],
       "hex": "#C9A643",
       "lab": [
-        69.5792,
-        1.9568,
-        54.1479
+        69.5689,
+        1.9877,
+        54.1868
       ]
     },
     {
@@ -1608,19 +1610,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "10",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        181.6296,
-        181.6296,
-        118.0823
+        181.2602,
+        181.2602,
+        117.4245
       ],
-      "hex": "#B6B676",
+      "hex": "#B5B575",
       "lab": [
-        72.5715,
-        -9.8108,
-        32.4145
+        72.4312,
+        -9.8451,
+        32.5709
       ]
     },
     {
@@ -1628,19 +1630,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "20",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        190.1933,
-        190.1933,
-        134.0431
+        189.6373,
+        189.6373,
+        133.0137
       ],
-      "hex": "#BEBE86",
+      "hex": "#BEBE85",
       "lab": [
-        75.8267,
-        -8.883,
-        28.4408
+        75.6159,
+        -8.945,
+        28.6945
       ]
     },
     {
@@ -1648,19 +1650,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "30",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        198.9951,
-        198.9951,
-        150.6194
+        198.2537,
+        198.2537,
+        149.2423
       ],
-      "hex": "#C7C797",
+      "hex": "#C6C695",
       "lab": [
-        79.1613,
-        -7.8218,
-        24.3082
+        78.8814,
+        -7.9116,
+        24.6447
       ]
     },
     {
@@ -1668,19 +1670,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "40",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        207.2728,
-        207.2728,
-        166.4586
+        206.0536,
+        206.0536,
+        164.2544
       ],
-      "hex": "#CFCFA6",
+      "hex": "#CECEA4",
       "lab": [
-        82.2891,
-        -6.7204,
-        20.3469
+        81.8317,
+        -6.8677,
+        20.8624
       ]
     },
     {
@@ -1688,19 +1690,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "50",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3394",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        215.7932,
-        215.7932,
-        182.3424
+        214.9111,
+        214.9111,
+        180.7766
       ],
-      "hex": "#D8D8B6",
+      "hex": "#D7D7B5",
       "lab": [
-        85.4865,
-        -5.5914,
-        16.5378
+        85.1578,
+        -5.6985,
+        16.8903
       ]
     },
     {
@@ -1708,19 +1710,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "60",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.3036",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        220.9088,
-        220.9088,
-        191.8321
+        221.483,
+        221.483,
+        192.9745
       ],
-      "hex": "#DDDDC0",
+      "hex": "#DDDDC1",
       "lab": [
-        87.3982,
-        -4.8987,
-        14.3034
+        87.6141,
+        -4.8079,
+        14.0159
       ]
     },
     {
@@ -1728,19 +1730,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "70",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2629",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        229.4938,
-        229.4938,
-        207.6479
+        229.9653,
+        229.9653,
+        208.5903
       ],
-      "hex": "#E5E5D0",
+      "hex": "#E6E6D1",
       "lab": [
-        90.5919,
-        -3.7231,
-        10.6568
+        90.7686,
+        -3.6455,
+        10.4223
       ]
     },
     {
@@ -1748,19 +1750,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "80",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.2147",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        238.3647,
-        238.3647,
-        223.9539
+        237.9958,
+        237.9958,
+        223.3164
       ],
-      "hex": "#EEEEE0",
+      "hex": "#EEEEDF",
       "lab": [
-        93.8752,
-        -2.4809,
-        6.9701
+        93.7399,
+        -2.5264,
+        7.1025
       ]
     },
     {
@@ -1768,19 +1770,19 @@
       "material_a": "C",
       "material_b": "E",
       "nominal_b_percent": "90",
-      "pitch_mm": "0.48",
-      "minority_square_side_mm": "0.1518",
-      "silk_clearance_mm": "0",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        246.2561,
-        246.2561,
-        238.6779
+        246.5899,
+        246.5899,
+        239.3621
       ],
-      "hex": "#F6F6EF",
+      "hex": "#F7F7EF",
       "lab": [
-        96.7875,
-        -1.3154,
-        3.6379
+        96.9119,
+        -1.2551,
+        3.4686
       ]
     },
     {
@@ -1808,19 +1810,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "10",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "0.5692",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        184.4744,
-        147.8743,
-        60.234
+        204.9397,
+        170.5855,
+        80.3519
       ],
-      "hex": "#B8943C",
+      "hex": "#CDAB50",
       "lab": [
-        63.1109,
-        4.1922,
-        49.9863
+        71.2326,
+        2.1199,
+        50.1833
       ]
     },
     {
@@ -1828,19 +1830,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "20",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "0.805",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        178.2852,
-        144.1138,
-        68.6482
+        211.5526,
+        180.9515,
+        101.0567
       ],
-      "hex": "#B29045",
+      "hex": "#D4B565",
       "lab": [
-        61.5738,
-        4.0877,
-        44.1432
+        74.7628,
+        1.0315,
+        44.4269
       ]
     },
     {
@@ -1848,19 +1850,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "30",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "0.9859",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        175.5133,
-        144.1751,
-        80.0258
+        218.2946,
+        191.7035,
+        122.0779
       ],
-      "hex": "#B09050",
+      "hex": "#DAC07A",
       "lab": [
-        61.4416,
-        3.7508,
-        38.1782
+        78.4205,
+        0.125,
+        38.4905
       ]
     },
     {
@@ -1868,19 +1870,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "40",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "1.1384",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        173.4347,
-        145.0533,
-        92.1596
+        224.1701,
+        201.1784,
+        141.0239
       ],
-      "hex": "#AD915C",
+      "hex": "#E0C98D",
       "lab": [
-        61.6351,
-        3.5255,
-        31.9624
+        81.6513,
+        -0.4207,
+        33.024
       ]
     },
     {
@@ -1888,19 +1890,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "50",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "1.2728",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.226274,
+      "silk_clearance_mm": 0,
       "rgb": [
-        172.0957,
-        146.8413,
-        105.2126
+        229.9498,
+        210.8926,
+        161.2062
       ],
-      "hex": "#AC9369",
+      "hex": "#E6D3A1",
       "lab": [
-        62.1899,
-        3.4252,
-        25.5549
+        84.9618,
+        -0.7652,
+        27.0545
       ]
     },
     {
@@ -1908,19 +1910,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "60",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "1.1384",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.202386,
+      "silk_clearance_mm": 0,
       "rgb": [
-        164.7512,
-        141.006,
-        107.7889
+        233.7751,
+        217.695,
+        175.7299
       ],
-      "hex": "#A58D6C",
+      "hex": "#EADAB0",
       "lab": [
-        59.9821,
-        3.9399,
-        21.0516
+        87.273,
+        -0.9073,
+        22.6996
       ]
     },
     {
@@ -1928,19 +1930,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "70",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "0.9859",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.175271,
+      "silk_clearance_mm": 0,
       "rgb": [
-        178.5123,
-        159.9642,
-        136.6189
+        238.8148,
+        226.8353,
+        195.5341
       ],
-      "hex": "#B3A089",
+      "hex": "#EFE3C4",
       "lab": [
-        66.8632,
-        3.0157,
-        14.6584
+        90.3824,
+        -0.926,
+        16.7736
       ]
     },
     {
@@ -1948,19 +1950,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "80",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "0.805",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.143108,
+      "silk_clearance_mm": 0,
       "rgb": [
-        192.9419,
-        179.4189,
-        165.3224
+        243.6919,
+        235.582,
+        214.3368
       ],
-      "hex": "#C1B3A5",
+      "hex": "#F4ECD6",
       "lab": [
-        73.8478,
-        2.4293,
-        8.9271
+        93.3643,
+        -0.7801,
+        11.2794
       ]
     },
     {
@@ -1968,19 +1970,19 @@
       "material_a": "D",
       "material_b": "E",
       "nominal_b_percent": "90",
-      "pitch_mm": "1.8",
-      "minority_square_side_mm": "0.5692",
-      "silk_clearance_mm": "0.18",
+      "pitch_mm": 0.32,
+      "minority_square_side_mm": 0.101193,
+      "silk_clearance_mm": 0,
       "rgb": [
-        209.7828,
-        201.5362,
-        196.4431
+        249.2128,
+        245.2193,
+        234.7255
       ],
-      "hex": "#D2CAC4",
+      "hex": "#F9F5EB",
       "lab": [
-        81.6747,
-        1.9661,
-        3.5568
+        96.6562,
+        -0.4596,
+        5.5144
       ]
     },
     {

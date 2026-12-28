@@ -10,7 +10,7 @@ from .pipeline import MASKS, analyze, save_analysis
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Generate PCB artwork from one photo and one V2 color card.')
+    parser = argparse.ArgumentParser(description='Generate PCB artwork from one photo and one solder-mask color card.')
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument('--image', type=Path)
     source.add_argument('--demo', action='store_true')

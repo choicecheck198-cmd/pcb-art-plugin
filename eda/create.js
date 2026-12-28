@@ -1,5 +1,5 @@
 const name=settings.name;
-const uuid=await eda.dmt_Project.createProject(name,'pcb-art-'+Date.now(),undefined,undefined,'100 x 100 mm artwork / V2 '+settings.mask+' solder-mask card',undefined,EDMT_ProjectFileFormat.EPRJ3);
+const uuid=await eda.dmt_Project.createProject(name,'pcb-art-'+Date.now(),undefined,undefined,'100 x 100 mm artwork / '+settings.mask+' solder-mask card',undefined,EDMT_ProjectFileFormat.EPRJ3);
 if(!uuid) throw Error('project creation failed');
 if(!await eda.dmt_Project.openProject(uuid)||!await eda.dmt_Project.waitForReady()) throw Error('project open failed');
 const boards=await eda.dmt_Board.getAllBoardsInfo();
