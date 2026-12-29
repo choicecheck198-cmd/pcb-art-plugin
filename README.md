@@ -38,6 +38,8 @@ python -m venv .venv
 
 ## 参赛主案例
 
+[目标验收表](docs/acceptance.md) · [实测记录](docs/acceptance-results.json)
+
 三个案例使用同一张动漫人物图 `catten.jpg`，分别验证矩形 PCB、人物外形和面部细节。将本地图片放到工程根目录，或替换命令中的图片路径。公开演示时选用有公开展示授权的图片。
 
 先按上面的步骤安装依赖、准备 IS-Net 和 StyleAnime 权重，再启动工作台。以下 PowerShell 命令从本机工作台生成并保存匹配图、匹配记录和图层数据。

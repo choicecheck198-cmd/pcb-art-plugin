@@ -1,0 +1,274 @@
+{
+  "validation_date": "2026-12-29",
+  "software_revision": "346b63ecceb4cc695bae80334e6201930974b6fe",
+  "environment": {
+    "os": "Windows-11-10.0.22631-SP0",
+    "python": "3.13.2",
+    "packages": {
+      "opencv-python-headless": "4.14.0.94",
+      "scikit-image": "0.26.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "onnxruntime": "1.32.0",
+      "torch": "2.16.0+cpu",
+      "Pillow": "12.3.0"
+    }
+  },
+  "input": {
+    "file": "catten.jpg",
+    "sha256": "2f454089eac19ed0d1c0a3b97e24e1a9113a83c37e7df4abd84c4d8de77ac311"
+  },
+  "models": [
+    {
+      "name": "IS-Net anime",
+      "artifact": "isnet-anime.onnx",
+      "sha256": "f15622d853e8260172812b657053460e20806f04b9e05147d49af7bed31a6e99",
+      "function": "foreground extraction"
+    },
+    {
+      "name": "StyleAnime BiSeNet",
+      "artifact": "pretrained_anime_parsing.pth",
+      "sha256": "64f1b1989477c7cf278f3465f738ce461d9f45f13057aea02e79700608bb1f9e",
+      "function": "face part parsing",
+      "variant": "local PyTorch-compatible conversion of author checkpoint"
+    }
+  ],
+  "extension": {
+    "version": "0.1.0",
+    "bytes": 816,
+    "sha256": "6d9ab34cd1a7a964430bd1d7e4c5b3a61134255593ef9b745d7e39ca135e9f66",
+    "entries": [
+      "extension.json",
+      "dist/index.js"
+    ]
+  },
+  "purple_palette": {
+    "version": "V6",
+    "samples": 100,
+    "eda_render_sha256": "7ec1c4c7e2d5fbe9426621c2067f3c2b212c15940126236266a0ee817a6bf572"
+  },
+  "cases": {
+    "rectangular": {
+      "input_size_px": [
+        768,
+        768
+      ],
+      "palette": {
+        "name": "紫色",
+        "key": "purple",
+        "version": "V6",
+        "source_render_sha256": "7ec1c4c7e2d5fbe9426621c2067f3c2b212c15940126236266a0ee817a6bf572",
+        "mean_delta_e": 7.827,
+        "p90_delta_e": 12.887,
+        "distinct_colors": 33,
+        "artwork_cell_mm": 0.32
+      },
+      "initial_superpixels": 807,
+      "regions": 135,
+      "face_parsing": {
+        "model": "StyleAnime",
+        "status": "disabled"
+      },
+      "geometry": {
+        "sample_grid": [
+          300,
+          300
+        ],
+        "artwork_grid": [
+          300,
+          300
+        ],
+        "removed_silk_pixels": 261654,
+        "rectangles": {
+          "TOP": 63425,
+          "TOP_SOLDER_MASK": 21470,
+          "TOP_SILKSCREEN": 71341
+        }
+      },
+      "facial_strokes": [],
+      "matched_png_mode": "RGB",
+      "eda": {
+        "saved": true,
+        "rectangles_by_layer": {
+          "TOP": 63425,
+          "TOP_SOLDER_MASK": 21470,
+          "TOP_SILKSCREEN": 71341
+        },
+        "image_primitives_by_layer": {
+          "TOP": 159,
+          "TOP_SOLDER_MASK": 54,
+          "TOP_SILKSCREEN": 179
+        },
+        "board_outline_vertices": 4,
+        "board_bounds_mm": [
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "silhouette": {
+      "input_size_px": [
+        768,
+        768
+      ],
+      "palette": {
+        "name": "紫色",
+        "key": "purple",
+        "version": "V6",
+        "source_render_sha256": "7ec1c4c7e2d5fbe9426621c2067f3c2b212c15940126236266a0ee817a6bf572",
+        "mean_delta_e": 8.843,
+        "p90_delta_e": 12.819,
+        "distinct_colors": 29,
+        "artwork_cell_mm": 0.32
+      },
+      "initial_superpixels": 888,
+      "regions": 124,
+      "face_parsing": {
+        "model": "StyleAnime",
+        "status": "disabled"
+      },
+      "geometry": {
+        "sample_grid": [
+          300,
+          300
+        ],
+        "artwork_grid": [
+          300,
+          300
+        ],
+        "removed_silk_pixels": 193348,
+        "rectangles": {
+          "TOP": 64624,
+          "TOP_SOLDER_MASK": 20668,
+          "TOP_SILKSCREEN": 70055
+        },
+        "outline_vertices": 125,
+        "edge_margin_mm": 0.2
+      },
+      "facial_strokes": [],
+      "outline": {
+        "closed": true,
+        "points_including_closure": 126,
+        "vertices": 125
+      },
+      "matched_png_mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "eda": {
+        "saved": true,
+        "rectangles_by_layer": {
+          "TOP": 64624,
+          "TOP_SOLDER_MASK": 20668,
+          "TOP_SILKSCREEN": 70055
+        },
+        "image_primitives_by_layer": {
+          "TOP": 162,
+          "TOP_SOLDER_MASK": 52,
+          "TOP_SILKSCREEN": 176
+        },
+        "board_outline_vertices": 125,
+        "board_bounds_mm": [
+          95.875,
+          95.875
+        ]
+      }
+    },
+    "face": {
+      "input_size_px": [
+        768,
+        768
+      ],
+      "palette": {
+        "name": "紫色",
+        "key": "purple",
+        "version": "V6",
+        "source_render_sha256": "7ec1c4c7e2d5fbe9426621c2067f3c2b212c15940126236266a0ee817a6bf572",
+        "mean_delta_e": 7.666,
+        "p90_delta_e": 12.605,
+        "distinct_colors": 41,
+        "artwork_cell_mm": 0.32
+      },
+      "initial_superpixels": 807,
+      "regions": 317,
+      "face_parsing": {
+        "model": "StyleAnime",
+        "status": "active",
+        "parts": [
+          "background",
+          "skin",
+          "l_brow",
+          "r_brow",
+          "l_eye",
+          "r_eye",
+          "nose",
+          "mouth",
+          "neck",
+          "cloth",
+          "hair",
+          "hat"
+        ]
+      },
+      "geometry": {
+        "sample_grid": [
+          300,
+          300
+        ],
+        "artwork_grid": [
+          300,
+          300
+        ],
+        "removed_silk_pixels": 242674,
+        "rectangles": {
+          "TOP": 64700,
+          "TOP_SOLDER_MASK": 22456,
+          "TOP_SILKSCREEN": 71241
+        }
+      },
+      "facial_strokes": [
+        {
+          "part": "nose",
+          "source_pixels": 30,
+          "sample": "REF-C"
+        },
+        {
+          "part": "mouth",
+          "source_pixels": 32,
+          "sample": "REF-C"
+        }
+      ],
+      "matched_png_mode": "RGB",
+      "eda": {
+        "saved": true,
+        "rectangles_by_layer": {
+          "TOP": 64700,
+          "TOP_SOLDER_MASK": 22456,
+          "TOP_SILKSCREEN": 71241
+        },
+        "image_primitives_by_layer": {
+          "TOP": 162,
+          "TOP_SOLDER_MASK": 57,
+          "TOP_SILKSCREEN": 179
+        },
+        "board_outline_vertices": 4,
+        "board_bounds_mm": [
+          100.0,
+          100.0
+        ]
+      }
+    }
+  },
+  "negative_cases": [
+    {
+      "case": "invalid-analyze-parameters",
+      "http_status": 400,
+      "message": "分区参数无效，请刷新工作台，重新选择阻焊颜色和图片。"
+    },
+    {
+      "case": "expired-preview",
+      "http_status": 409,
+      "message": "预览已过期或服务已重启。"
+    }
+  ]
+}
