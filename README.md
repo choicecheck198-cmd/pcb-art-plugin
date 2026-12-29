@@ -6,6 +6,8 @@
 
 ## 运行
 
+首次配置可把 [AI 安装与复现提示词](docs/ai-setup-prompt.md) 发给能操作 Windows 终端的 AI，让它检查环境、安装所需工具并验证样例。
+
 在本工程目录打开 PowerShell 7。当前工作区可直接运行下方的启动脚本。拷贝到另一台机器时，先安装 Python 3.11 或更新版本，再建立项目环境。
 
 ```powershell
@@ -36,9 +38,9 @@ python -m venv .venv
 
 空白 PCB 直接生成外形。已有单个矩形板框时，需勾选「替换现有矩形板框」再导入，原有图元会保留。关闭开关恢复普通矩形板流程。命令行可用 `--remove-background`。模型下载后缓存在 `models/`，原始图片仅在本机处理。[IS-Net 动漫权重与预处理](https://github.com/danielgatis/rembg/blob/main/rembg/sessions/dis_anime.py)
 
-## 参赛主案例
+## 示例与复现
 
-[目标验收表](docs/acceptance.md) · [实测记录](docs/acceptance-results.json)
+[功能验证说明](docs/acceptance.md) · [实测数据](docs/acceptance-results.json)
 
 三个案例使用仓库根目录的同一张动漫人物图，分别验证矩形 PCB、人物外形和面部细节。克隆仓库后可直接使用下方命令。 [查看样例 catten.jpg](catten.jpg)
 
@@ -48,7 +50,7 @@ python -m venv .venv
 $image = (Resolve-Path -LiteralPath './catten.jpg').Path
 $endpoint = 'http://127.0.0.1:8765/analyze'
 
-function Invoke-ContestCase {
+function Invoke-Example {
     param([string]$Name, [int]$Background, [int]$StyleAnime)
 
     $uri = "${endpoint}?mask=purple&background=$Background&styleanime=$StyleAnime"
@@ -61,9 +63,9 @@ function Invoke-ContestCase {
     [IO.File]::WriteAllBytes((Join-Path (Resolve-Path $output) 'matched.png'), $png)
 }
 
-Invoke-ContestCase -Name 'rectangular' -Background 0 -StyleAnime 0
-Invoke-ContestCase -Name 'silhouette'  -Background 1 -StyleAnime 0
-Invoke-ContestCase -Name 'face'        -Background 0 -StyleAnime 1
+Invoke-Example -Name 'rectangular' -Background 0 -StyleAnime 0
+Invoke-Example -Name 'silhouette'  -Background 1 -StyleAnime 0
+Invoke-Example -Name 'face'        -Background 0 -StyleAnime 1
 ```
 
 | 案例 | 预期结果和核对方式 |
@@ -88,7 +90,11 @@ EDA 写板使用桌面端半离线模式。查看 3D 预览时，把右侧「板
 | [capture.js](eda/capture.js) | EDA 3D 画布导出脚本模板。CLI 注入 `identity`、`outputPath` 后执行，采集前在预览右侧设置板色。 |
 | [extension/index.js](extension/index.js) | EDA 的 PCB 菜单入口。菜单打开工作台，算法由 Python 服务执行。 |
 
-参赛主案例使用紫色 V6 色卡。分区图用区域 Lab 均值填色，匹配图用色卡里的实际渲染 RGB 填色。通过样块编号生成的点阵仍会在 EDA 3D 中清晰可见。结构验证覆盖图层与 3D 预览，生产尺寸与间距仍需按制造要求验证。
+示例使用紫色 V6 色卡。分区图用区域 Lab 均值填色，匹配图用色卡里的实际渲染 RGB 填色。通过样块编号生成的点阵仍会在 EDA 3D 中清晰可见。结构验证覆盖图层与 3D 预览，生产尺寸与间距仍需按制造要求验证。
+
+## 路线图
+
+后续计划接入大语言模型或 AI Agent，用自然语言选择阻焊色卡、设置图像处理选项和定位目标 PCB，并在用户确认后调用现有的图层生成与导入流程。目前的图像处理使用本地 IS-Net 前景模型、StyleAnime 面部分割模型和传统图像处理算法。
 
 ## 扩展位置
 
