@@ -4,11 +4,14 @@ from dataclasses import dataclass
 import json
 from pathlib import Path
 
+import cv2
 import numpy as np
 from PIL import Image, ImageOps
+from scipy.ndimage import binary_dilation
 from skimage.color import lab2rgb, rgb2lab
 from skimage.segmentation import slic
 
+from .facial_strokes import nose_and_mouth_strokes
 from .palette import match_palette
 from .segmentation import eye_skin_islands, merge_regions, region_statistics, split_by_part, to_uint8
 from .styleanime import PART_NAMES, parse_parts
@@ -26,12 +29,57 @@ class Analysis:
     recipes: list
     report: dict
     contour: np.ndarray | None = None
+    facial_stroke_regions: tuple[int, ...] = ()
+    refined_headwear: np.ndarray | None = None
 
     def contour_preview(self):
         import cv2
         preview = self.mapped.copy()
         cv2.polylines(preview, [self.contour], True, (62, 29, 104, 255), 2, cv2.LINE_AA)
         return preview
+
+
+def refine_headwear(lab, labels, parts):
+    """Align existing headwear color boundaries with edges in the source image."""
+    eye_ids = [PART_NAMES.index(name) for name in ('l_eye', 'r_eye')]
+    eye_y, _ = np.nonzero(np.isin(parts, eye_ids))
+    hat = (parts == PART_NAMES.index('hat')) & (labels >= 0)
+    hat_y, _ = np.nonzero(hat)
+    if not eye_y.size or not hat_y.size:
+        return None
+
+    top, eye = hat_y.min(), np.percentile(eye_y, 5)
+    if eye - top < 16:
+        return None
+    subject = binary_dilation(hat, iterations=3) & (labels >= 0)
+    subject[int(top + .68 * (eye - top)):] = False
+    ys, xs = np.nonzero(subject)
+    if ys.size < 240:
+        return None
+
+    area = (slice(max(0, ys.min()-8), ys.max()+9), slice(max(0, xs.min()-8), xs.max()+9))
+    source = lab[area][..., 0].astype(np.float32) / 100
+    local = labels[area].copy()
+    mask = subject[area]
+
+    def average(arr):
+        return cv2.boxFilter(arr, -1, (9, 9))
+
+    mean = average(source)
+    variance = np.maximum(average(source*source) - mean*mean, 0)
+    best = np.full(source.shape, -np.inf, dtype=np.float32)
+    refined = local.copy()
+    for region in np.unique(local[mask]):
+        seed = (local == region).astype(np.float32)
+        seed_mean = average(seed)
+        slope = (average(source*seed) - mean*seed_mean) / (variance + .002)
+        offset = seed_mean - slope*mean
+        score = average(slope)*source + average(offset) + .025*seed
+        better = mask & (score > best)
+        best[better] = score[better]
+        refined[better] = region
+    labels[area][mask] = refined[mask]
+    return subject
 
 
 def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6, remove_background=False,
@@ -70,8 +118,26 @@ def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6, 
     if palette['key'] != mask:
         raise ValueError('The selected palette file contains the wrong solder-mask color.')
     inherit = eye_skin_islands(labels, region_parts, lab, counts) if region_parts is not None else {}
-    stats, mapped, recipes = match_palette(means, labels, lab, palette, inherit)
     region_rgb = to_uint8(lab2rgb(means[None, :, :])[0])
+    partition = region_rgb[labels]
+    refined_headwear = None
+    if parts is not None and mask == 'purple':
+        refined_headwear = refine_headwear(lab, labels, parts)
+        if refined_headwear is not None:
+            partition[refined_headwear] = region_rgb[labels[refined_headwear]]
+    facial_stroke_regions = {}
+    if parts is not None:
+        for name, stroke in nose_and_mouth_strokes(rgb, parts):
+            stroke &= (labels >= 0) & (labels < len(region_rgb))
+            if not stroke.any():
+                continue
+            region = len(means)
+            facial_stroke_regions[region] = labels[stroke]
+            means = np.vstack((means, lab[stroke].mean(axis=0)))
+            region_parts = np.append(region_parts, PART_NAMES.index(name))
+            labels[stroke] = region
+    counts = np.bincount(labels[labels >= 0], minlength=len(means))
+    stats, mapped, recipes = match_palette(means, labels, lab, palette, inherit, facial_stroke_regions)
     report = {
         'input_size_wh': list(photo.size),
         'initial_superpixels': superpixels,
@@ -91,14 +157,17 @@ def analyze(image, mask='purple', segments=950, compactness=9, merge_delta_e=6, 
         report['face_parsing']['parts'] = [PART_NAMES[part] for part in np.unique(region_parts)]
     for region, neighbor in inherit.items():
         report['selected_regions'][region]['palette_blended_with'] = int(neighbor)
-    partition, matched = region_rgb[labels], mapped[labels]
+    for region in facial_stroke_regions:
+        report['selected_regions'][region]['facial_stroke'] = True
+    matched = mapped[labels]
     if foreground is not None:
         alpha = foreground.astype(np.uint8) * 255
         partition = np.dstack((partition, alpha))
         matched = np.dstack((matched, alpha))
         report['character'] = dict(model='IS-Net', pixels=int(foreground.sum()),
                                    vertices=len(contour))
-    return Analysis(rgb, partition, matched, labels, recipes, report, contour)
+    return Analysis(rgb, partition, matched, labels, recipes, report, contour,
+                    tuple(facial_stroke_regions), refined_headwear)
 
 
 def save_analysis(analysis, output):

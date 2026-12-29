@@ -68,8 +68,30 @@ def build_geometry(analysis):
     top, left = (cells-h)//2, (cells-w)//2
     recipes = np.full((cells,cells), indexes['REF-A'], dtype=np.uint8)
     sampled = analysis.labels[np.ix_(ys,xs)]
+    for region in getattr(analysis, 'facial_stroke_regions', ()):
+        # A thin source stroke can fall between the centers of all output cells.
+        stroke_y, stroke_x = np.nonzero(analysis.labels == region)
+        stroke_y = ((stroke_y + .5) * h / height).astype(int)
+        stroke_x = ((stroke_x + .5) * w / width).astype(int)
+        sampled[stroke_y, stroke_x] = region
     recipes[top:top+h,left:left+w] = np.where(sampled >= 0, lookup[sampled], indexes['REF-A'])
-    grid_recipes = recipes.repeat(cell_pixels, axis=0).repeat(cell_pixels, axis=1)
+    headwear = getattr(analysis, 'refined_headwear', None)
+    if headwear is None:
+        grid_recipes = recipes.repeat(cell_pixels, axis=0).repeat(cell_pixels, axis=1)
+    else:
+        # Split only headwear color boundaries into half-cells. The measured dot pitch stays the same.
+        fine_ys = ((np.arange(h*2)+.5)*height/(h*2)).astype(int)
+        fine_xs = ((np.arange(w*2)+.5)*width/(w*2)).astype(int)
+        fine_labels = analysis.labels[np.ix_(fine_ys,fine_xs)]
+        coarse_headwear = headwear[np.ix_(ys,xs)]
+        fine_headwear = headwear[np.ix_(fine_ys,fine_xs)]
+        fine_area = fine_headwear | coarse_headwear.repeat(2, axis=0).repeat(2, axis=1)
+        fine_recipes = recipes.repeat(2, axis=0).repeat(2, axis=1)
+        inner = fine_recipes[2*top:2*(top+h),2*left:2*(left+w)]
+        exact = fine_labels[fine_area]
+        inner[fine_area] = np.where(exact >= 0, lookup[exact], indexes['REF-A'])
+        half_cell = cell_pixels // 2
+        grid_recipes = fine_recipes.repeat(half_cell, axis=0).repeat(half_cell, axis=1)
     centers = (np.arange(nominal)+.5) * GRID_MM
     masks = np.zeros((len(LAYERS), nominal, nominal), dtype=bool)
     flush_de = []
