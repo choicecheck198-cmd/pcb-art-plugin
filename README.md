@@ -1,5 +1,7 @@
 # PCB 图像工坊
 
+#嘉立创EDA AI生态热身赛
+
 导入图片后自动生成颜色与明度分区图、色卡匹配图和 EDA 图层数据。每次转换只使用一张阻焊色卡，默认选紫色。界面由本机 Python 服务提供，图片在内存中处理。
 
 ## 运行
@@ -34,14 +36,41 @@ python -m venv .venv
 
 空白 PCB 直接生成外形。已有单个矩形板框时，需勾选「替换现有矩形板框」再导入，原有图元会保留。关闭开关恢复普通矩形板流程。命令行可用 `--remove-background`。模型下载后缓存在 `models/`，原始图片仅在本机处理。[IS-Net 动漫权重与预处理](https://github.com/danielgatis/rembg/blob/main/rembg/sessions/dis_anime.py)
 
-## 命令行复现与独立工程示例
+## 参赛主案例
+
+三个案例使用同一张动漫人物图 `catten.jpg`，分别验证矩形 PCB、人物外形和面部细节。将本地图片放到工程根目录，或替换命令中的图片路径。公开演示时选用有公开展示授权的图片。
+
+先按上面的步骤安装依赖、准备 IS-Net 和 StyleAnime 权重，再启动工作台。以下 PowerShell 命令从本机工作台生成并保存匹配图、匹配记录和图层数据。
 
 ```powershell
-& ./.venv/Scripts/python.exe -m pcb_art --demo --mask purple --geometry --output ./runs/demo
-& ./eda/new-board.ps1 -GeometryFile ./runs/demo/geometry.json -Name 'PCB Art Demo'
+$image = (Resolve-Path -LiteralPath './catten.jpg').Path
+$endpoint = 'http://127.0.0.1:8765/analyze'
+
+function Invoke-ContestCase {
+    param([string]$Name, [int]$Background, [int]$StyleAnime)
+
+    $uri = "${endpoint}?mask=purple&background=$Background&styleanime=$StyleAnime"
+    $result = Invoke-RestMethod -Uri $uri -Method Post -InFile $image -ContentType 'application/octet-stream'
+    $output = Join-Path 'runs' $Name
+    New-Item -ItemType Directory -Path $output -Force | Out-Null
+    $result.report | ConvertTo-Json -Depth 20 | Set-Content "$output/results.json" -Encoding utf8
+    $result.geometry | ConvertTo-Json -Depth 20 -Compress | Set-Content "$output/geometry.json" -Encoding utf8
+    $png = [Convert]::FromBase64String(($result.matched -split ',', 2)[1])
+    [IO.File]::WriteAllBytes((Join-Path (Resolve-Path $output) 'matched.png'), $png)
+}
+
+Invoke-ContestCase -Name 'rectangular' -Background 0 -StyleAnime 0
+Invoke-ContestCase -Name 'silhouette'  -Background 1 -StyleAnime 0
+Invoke-ContestCase -Name 'face'        -Background 0 -StyleAnime 1
 ```
 
-把 `--demo` 换成 `--image "图片路径"` 即可处理任意输入图片。CLI 支持调整 `--segments`、`--compactness` 和 `--merge-delta-e`。EDA 写板需要桌面端半离线模式和 PATH 中的 `lceda-pro`。写板会创建独立工程、保存并打开 3D 标签；在预览右侧把「板子颜色」切换到本次选择的阻焊颜色。桌面端 4.1.128 的板色设置可能随 3D 标签重开而恢复默认。
+| 案例 | 预期结果和核对方式 |
+|---|---|
+| 矩形 PCB | `runs/rectangular/` 生成紫色 V6 匹配图和点阵图层。在网页关闭「去背景」后运行同一输入，导入空白 PCB，确认新增 100 mm × 100 mm 矩形板框并保存图案。 |
+| 人物外形 | `runs/silhouette/matched.png` 保留透明背景，图层数据的 `outlineMm` 首尾相同。在网页开启「去背景」后运行同一输入，导入另一张空白 PCB 并核对闭合人物外轮廓。 |
+| 面部细节 | `runs/face/results.json` 的 `face_parsing.status` 为 `active`。将匹配图与矩形案例放在同一倍率下对比，检查鼻尖、嘴线和护目镜边缘。 |
+
+EDA 写板使用桌面端半离线模式。查看 3D 预览时，把右侧「板子颜色」切换为紫色。使用当前 PCB 的矩形和人物外形案例时，分别选择空白目标页。
 
 ## 代码地图
 
@@ -57,12 +86,10 @@ python -m venv .venv
 | [capture.js](eda/capture.js) | EDA 3D 画布导出脚本模板。CLI 注入 `identity`、`outputPath` 后执行，采集前在预览右侧设置板色。 |
 | [extension/index.js](extension/index.js) | EDA 的 PCB 菜单入口。菜单打开工作台，算法由 Python 服务执行。 |
 
-V2 人物示例从 722 个超像素合并成 194 个区域，紫色 V2 色卡命中 40 种颜色。分区图用区域 Lab 均值填色，匹配图用色卡里的实际渲染 RGB 填色。通过样块编号生成的点阵仍会在 EDA 3D 中清晰可见。结构验证覆盖图层与 3D 预览，生产尺寸与间距仍需按制造要求验证。
+参赛主案例使用紫色 V6 色卡。分区图用区域 Lab 均值填色，匹配图用色卡里的实际渲染 RGB 填色。通过样块编号生成的点阵仍会在 EDA 3D 中清晰可见。结构验证覆盖图层与 3D 预览，生产尺寸与间距仍需按制造要求验证。
 
 ## 扩展位置
 
 分区策略可在 `pipeline.analyze()` 中替换，合并策略在 `segmentation.merge_regions()` 中迭代。实物测量完成后，用同一配方编号接入另一版色卡数据即可对比颜色。修改工艺点阵、有效画幅或层映射时，从 `geometry.build_geometry()` 入手；板尺寸约束同时由 `eda/new-board.ps1` 校验。
 
 运行 `python extension/build.py` 可重新打包菜单入口。工程采用官方 SDK 使用的扩展清单、入口全局对象和 ZIP 容器结构。[嘉立创扩展配置文档](https://prodocs.easyeda.com/cn/api/guide/extension-json.html)
-
-人物样例来自 NASA，为 scikit-image 的公开示例图。[图片来源](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut)
