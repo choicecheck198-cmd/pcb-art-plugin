@@ -17,7 +17,9 @@ python -m venv .venv
 ./start.ps1
 ```
 
-启动脚本会在后台运行服务，确认首页可访问后退出。关闭终端后仍可访问。电脑重启或服务退出后，在工程目录再次运行 `./start.ps1` 即可恢复。重复运行会先检查已有服务。请求记录和错误见 `runs/server.err.log`，上次启动的记录见 `runs/server.previous.log`。
+启动脚本会在后台运行服务，确认首页可访问后退出。需要随嘉立创 EDA 登录自动启动时，在工程目录运行一次 `./start.ps1 -KeepAlive`。任务 `PCB Art Workshop - EasyEDA` 每分钟通过 CLI 检查桌面会话，只有 EDA API 返回已登录账号时才启动或恢复 Python 服务。任务使用当前 Windows 账号和已安装的 EDA CLI。可在 Windows 任务计划程序中禁用该任务，以关闭后续自动启动。
+
+请求记录和错误见 `runs/server.err.log`，上次启动的记录见 `runs/server.previous.log`，进程启动和退出记录见 `runs/server.lifecycle.log`。
 
 1. 启动嘉立创 EDA 专业版桌面端的半离线模式，确认 PowerShell 7 的 `pwsh` 和 `lceda-pro` 在 PATH 中。打开 [本地工作台](http://127.0.0.1:8765/)，先选一张阻焊色卡再导入图片。
    上传图片或切换色卡只更新预览。打开目标 PCB 编辑页，核对网页中显示的工程和板名。多个窗口同时打开时，请在下拉框中选择目标。切换 PCB 后点击「刷新目标」。
