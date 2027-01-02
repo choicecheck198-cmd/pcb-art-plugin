@@ -17,7 +17,15 @@ python -m venv .venv
 ./start.ps1
 ```
 
-启动脚本会在后台运行服务，确认首页可访问后退出。需要随嘉立创 EDA 登录自动启动时，在工程目录运行一次 `./start.ps1 -KeepAlive`。任务 `PCB Art Workshop - EasyEDA` 每分钟通过 CLI 检查桌面会话，只有 EDA API 返回已登录账号时才启动或恢复 Python 服务。任务使用当前 Windows 账号和已安装的 EDA CLI。可在 Windows 任务计划程序中禁用该任务，以关闭后续自动启动。
+**默认手动启动。** 在工程目录运行 `./start.ps1`，脚本会在后台启动 Python 服务，确认首页可访问后退出。打开或登录嘉立创 EDA 与启动本机工作台是独立操作。
+
+**按需启用自动启动。** 在工程目录运行一次 `./start.ps1 -KeepAlive`。它会为当前 Windows 用户注册任务 `PCB Art Workshop - EasyEDA`，每分钟通过已安装的嘉立创 EDA CLI 检查桌面会话。只有检测到 EDA 账号已登录，任务才会启动或恢复 Python 服务。
+
+**恢复手动启动。**
+
+1. 如果启用过自动启动，在 Windows「任务计划程序 → 任务计划程序库」中找到 `PCB Art Workshop - EasyEDA`，右键选择「禁用」，即可停止后续检查。
+2. 如果工作台仍在运行，等写板和保存操作完成后，打开「任务管理器 → 详细信息」。右键单击表头，选择「选择列」，勾选「命令行」。找到命令行中含本工程路径和 `-m pcb_art.server` 的 Python 进程，结束该进程。
+3. 下次使用工作台时，在工程目录手动运行 `./start.ps1`。这些操作仅涉及本机定时任务和工作台进程。
 
 请求记录和错误见 `runs/server.err.log`，上次启动的记录见 `runs/server.previous.log`，进程启动和退出记录见 `runs/server.lifecycle.log`。
 
